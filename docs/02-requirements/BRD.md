@@ -1,16 +1,24 @@
-# Da Nang Flood Watch · Business Requirements Document
+# AI-Based Flood Prediction and Early Warning System Using Public Environmental Data (Da Nang) · Business Requirements Document
 
 ## 1. Document control
 
-v0.1 · 29 Dec 2026 · Draft for review · BA maintains the document · Mike coordinates review with Gem.
+v0.2 · 29 Dec 2026 · Draft for review · BA maintains the document · Mike coordinates review with Gem.
+
+**Revision from v0.1** — Added user scenarios, operating limits, recovery targets and a 20-item review. The six original requirement IDs are unchanged. New targets and policies are proposals for the team.
 
 ## 2. Executive summary
 
 Help people in Da Nang check expected rain, local hazards and active warnings before leaving home. The first review is on 6 January 2027.
 
-## 3. Problem
+**Vision** — Give residents and visitors one place to interpret local rainfall and hazards without confusing a forecast with an official alert. The one-month project will also assess whether public data can support a useful experimental prediction.
+
+## 3. Problem and workflows
 
 A visitor looking at a flood-prone street needs to know whether the map describes past exposure or an active warning. The team needs to validate this use case with residents and visitors.
+
+**Current workflow (hypothesis)** — A person checks a weather forecast, looks up the area separately and searches for a warning. The sources may cover different places or times. Validate this with users before claiming a time saving.
+
+**Proposed workflow** — Choose an area on the Da Nang map → read seven local forecast dates → inspect available hazard layers → check the applicable warning and its source. If the feed fails, show the gap and direct users to the issuing authority when a verified link exists.
 
 ## 4. Objectives and measures
 
@@ -22,13 +30,27 @@ Proposed demo targets, pending PO review.
 | BO-002 | Prevent misleading warning states | MET-002 — Correctly distinguish active, no active warning and unavailable in 3 of 3 test scenarios. |
 | BO-003 | Support a first review | MET-003 — Demonstrate one area from selection through warning status by 6 Jan. |
 
+**User outcome (proposed)** — BO-004 / MET-004: at least 4 of 5 pilot participants should correctly distinguish historical susceptibility from an active warning without coaching. The tester records anonymous counts during a two-scenario walkthrough. No results are available yet. Financial ROI is outside this prototype evaluation. Value is assessed through comprehension and demo readiness.
+
 ## 5. Scope
 
 The PO requested the map, forecast, flood information and warnings. Terrain and landslides are additional requirements awaiting release scheduling. Public alert delivery and automated evacuation advice are outside the proposed demo. ML/DL evaluation remains a month-long goal.
 
-## 6. Stakeholders
+**First draft** — Demonstrate BR-006 and BR-001 together. Include BR-002 and BR-005 with verified coverage or clearly labeled simulations. Record which cases use samples. A simulation verifies presentation only. BR-003 and BR-004 remain in project scope even if deferred from the demo.
+
+**Operating boundary** — Cover only areas within Da Nang supported by the source. A city forecast must retain its city label when viewing a neighborhood. No street-level guarantee, individual safety determination or round-the-clock emergency service is offered.
+
+## 6. Stakeholders and scenarios
 
 See [user needs and team responsibilities](../01-intake/stakeholders.md). The primary user is still open.
+
+| Proposed user | Context and experience | Review scenario |
+|---|---|---|
+| Resident (STK-001) | Knows the neighborhood, may have no forecasting experience | Before commuting, compare today's rain forecast with a warning for the selected area. |
+| Visitor (STK-002) | Unfamiliar with local geography and hazard terminology | Check a destination marked flood-prone and explain whether a warning is active. |
+| PO (STK-003) | Reviews scope and demo readiness | Ask the team to demonstrate a feed outage and identify simulated layers. |
+
+Internal roles: PM coordinates scope, BA maintains evidence, designer checks labels, developer builds the user flow, software engineer verifies feeds and tester records results. External parties include data publishers and warning authorities. Sponsor identity and provider contacts remain open (OQ-005).
 
 ## 7. Business requirements and acceptance checks
 
@@ -51,12 +73,23 @@ See [user needs and team responsibilities](../01-intake/stakeholders.md). The pr
 
 CON-001 — Public APIs. CON-002 — Free hosting. CON-003 — Six-person team, one month, first draft due 6 Jan 2027.
 
+**Data use and access (proposed)** — Use public environmental data and manual area selection. Avoid collecting precise user locations, personal profiles or participant names. Give viewers read-only access to the demo. Limit publishing rights to designated maintainers and keep credentials out of client code and version control.
+
+Before publishing a layer, record publisher, dataset version, geographic scope, attribution, reuse terms, update schedule and review date. Keep the evidence with the test record. Withhold layers with unresolved rights. Privacy and local publication obligations need review (OQ-006).
+
+**Availability and recovery (proposed)** — Target 100% completion of three scheduled demo checks (before, during and after review). This measures demo readiness only. If the app fails, the PO cannot review the live workflow. The software engineer should restore the last working demo within 30 minutes (recovery time objective). If recovery is delayed, use a labeled offline walkthrough and record the outage. Test recovery before the demo. Never replay an old warning as current.
+
 ## 10. Assumptions, dependencies and risks
 
 - ASM-001 — Users may check conditions on a phone before travel. Validate during review.
 - DEP-001 — Coverage, permitted reuse and update times must be checked for each source.
 - RSK-001 — Missing layers may mislead users. Label gaps and use clearly marked simulations for demonstrations.
 - RSK-002 — Insufficient historical observations may prevent model validation. Check data availability before choosing the target.
+
+- ASM-002 — Manual area selection and an on-screen status may meet first-draft needs. Confirm with the PO.
+- DEP-002 — BR-001 requires seven local forecast dates. BR-002 to BR-004 require distinct hazard and elevation sources. BR-005 requires a verified issuer, coverage and validity period. BR-006 depends on map access and hosting.
+- RSK-003 — API quotas or hosting outages could interrupt review. Test on the free tier, retain an offline example and log any fallback.
+- RSK-004 — A user could misread historical exposure as a live alert. Use separate labels, then run MET-004 and revise confusing labels before wider use.
 
 ## 11. Traceability
 
@@ -66,6 +99,17 @@ CON-001 — Public APIs. CON-002 — Free hosting. CON-003 — Six-person team, 
 | BR-003, BR-004 | BO-001 | SN-002 | SRC-002 |
 | BR-005 | BO-002 | SN-001 | SRC-001 |
 | BR-006, BR-001, BR-005 | BO-003 | SN-003 | SRC-001 |
+
+| Requirement | Why it matters | Feasibility check before live use |
+|---|---|---|
+| BR-001 | Plan around expected rain | Confirm units, dates and geographic resolution. |
+| BR-002 | Recognize historical exposure | Verify the hazard definition and mapped extent. |
+| BR-003 | Identify low ground | Confirm elevation datum and classification rule. |
+| BR-004 | Avoid confusing different hazards | Check independent landslide coverage and labels. |
+| BR-005 | Distinguish a warning from missing information | Verify issuer, expiry and outage handling. |
+| BR-006 | Tie information to the intended place | Test two selections against source boundaries. |
+
+BO-004 links BR-002 and BR-005 to SN-001 and SN-002 (SRC-001, SRC-002). The pilot target is a team proposal.
 
 ## 12. Open decisions
 
@@ -77,6 +121,9 @@ Suggested owners and review dates, not confirmed assignments.
 | OQ-002 | Which sources support each layer, elevation reference and freshness limit? | Software engineer | 31 Dec 2026 |
 | OQ-003 | Include terrain and landslides on 6 Jan? Is an on-screen warning enough? | PM + PO | 31 Dec 2026 |
 | OQ-004 | Predict water level or flood risk? Which horizon and observations support evaluation? | Developer + software engineer | 6 Jan 2027 |
+| OQ-005 | Confirm sponsor, publisher contacts and pilot participants. | PM | 31 Dec 2026 |
+| OQ-006 | Which local publication, attribution and privacy conditions apply? | BA + PM | 4 Jan 2027 |
+| OQ-007 | Approve targets, access rules and fallback procedure after rehearsal? | PO + Tester | 5 Jan 2027 |
 
 ## 13. Glossary and references
 
@@ -84,8 +131,35 @@ Suggested owners and review dates, not confirmed assignments.
 
 ## 14. Approval
 
-Awaiting PO review. Formal checklist scoring and sponsor approval have not been completed.
+Awaiting PO review. The desk review below covers document quality. Sponsor approval, user validation and operational tests remain outstanding.
 
 ## 15. Appendix
 
 [PO notes](interviews/SRC-001.md) · [Intake draft](../01-intake/intent.md)
+
+### BRD checklist review · 29 Dec 2026
+
+[Source workbook](https://github.com/ymoo567/SDLC-Prompt-Checklist/blob/HEAD/analysis/BRD_IEEE_29148_Checklist.xlsx) · Worksheet rows 2–21 · **12 Pass / 8 Partial**. Pass means the draft addresses the question. It does not certify compliance or indicate a successful product test. Follow-up owners and dates are proposed in §12.
+
+| Row | Topic | Result | Evidence or remaining action |
+|---|---|---|---|
+| 2 | Purpose and drivers | Pass | §§2–3, risk of confusing exposure and active alerts |
+| 3 | Objectives and success | Pass | §4, MET-001 to MET-004 and ROI rationale |
+| 4 | Scope | Partial | §5, confirm first-release layers (OQ-003) |
+| 5 | Vision | Pass | §2, project purpose and one-month evaluation |
+| 6 | Stakeholders | Partial | §6, confirm sponsor and providers (OQ-005) |
+| 7 | Personas | Pass | §6, two proposed profiles and contexts |
+| 8 | Constraints | Partial | §9, verify publication conditions (OQ-006) |
+| 9 | Current workflow | Partial | §3, validate the hypothesis with users (OQ-001, OQ-005) |
+| 10 | Target workflow | Pass | §3, area selection to warning check |
+| 11 | Scenarios | Pass | §6, resident, visitor and PO walkthroughs |
+| 12 | Single, clear obligations | Pass | §7, six individually testable shall statements |
+| 13 | Capability coverage | Partial | §§5–7, settle hazard definition and alert channel (OQ-001, OQ-003) |
+| 14 | Traceability | Pass | §§7 and 11, IDs, needs, sources and rationale |
+| 15 | Feasibility | Partial | §11, validate source availability and model evidence (OQ-002, OQ-004) |
+| 16 | Compliance | Partial | §9, document applicable rules and reuse rights (OQ-006) |
+| 17 | Continuity | Partial | §9, rehearse recovery and confirm targets (OQ-007) |
+| 18 | Security and access | Pass | §9, viewer and publisher permissions |
+| 19 | Assumptions | Pass | §10, ASM-001 and ASM-002 |
+| 20 | Dependencies | Pass | §10, DEP-001 and DEP-002 |
+| 21 | Risks | Pass | §10, RSK-001 to RSK-004 and fallback actions |
