@@ -2,11 +2,11 @@
 
 **Da Nang Flood Watch · Dec 29, 2026 – Jan 6, 2027**
 
-**Goal** — Demonstrate the first MVP draft with an interactive Da Nang map and a seven-day rainfall forecast.
+**Goal** — Select an area on the Da Nang map, view seven days of rainfall forecasts and check the warning status.
 
 **Plan submission** — Before 08:00 on Dec 30, 2026. [PO meeting notes](../02-requirements/interviews/SRC-001.md)
 
-Each PIC owns the output and can ask teammates for help. Roles and effort are proposed. The PM should confirm estimates with each PIC before submitting. The BA collects feature ideas from all six roles.
+Each person in charge (PIC) owns the output and can ask teammates for help. Roles and effort are proposed. The PM should confirm estimates with each PIC before submitting. The BA collects feature ideas from all six roles.
 
 ## Tasks
 
@@ -27,6 +27,8 @@ Effort is in person-days. From and To indicate planned work dates. Due is the de
 | 11 | Test MVP and report defects | Tester | 1 | Jan 5 | Jan 6 | Jan 6 | Not Started |
 | 12 | Deploy MVP on free hosting | SE | 0.5 | Jan 5 | Jan 6 | Jan 6 | Not Started |
 | 13 | Lead final review and demo | PM | 0.5 | Jan 6 | Jan 6 | Jan 6 | Not Started |
+
+**Estimated effort for 13 tasks** — 12 person-days including the optional mock-up, 11 without it.
 
 ## Weekly Milestones
 
