@@ -1,6 +1,6 @@
 # Week 1 — Project Plan
 
-**Da Nang Flood Watch · Dec 29, 2026 – Jan 6, 2027**
+**AI-Based Flood Prediction and Early Warning System Using Public Environmental Data (Da Nang) · Dec 29, 2026 – Jan 6, 2027**
 
 **Goal** — Select an area on the Da Nang map, view seven days of rainfall forecasts and check the warning status.
 
