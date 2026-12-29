@@ -14,19 +14,19 @@ Effort is in person-days. From and To indicate planned work dates. Due is the de
 
 | No. | Task | PIC | Effort | From | To | Due | Status |
 |---|---|---|---:|---|---|---|---|
-| 1 | Finalize and submit plan | PM | 0.5 | Dec 29 | Dec 29 | Before 08:00 Dec 30 | In Progress |
-| 2 | Consolidate feature list | BA | 1 | Dec 29 | Dec 30 | Jan 6 | Not Started |
-| 3 | Verify public APIs and data coverage | SE | 1 | Dec 29 | Dec 30 | Jan 6 | Not Started |
-| 4 | Select stack with SE | Developer | 0.5 | Dec 30 | Dec 30 | Jan 6 | Not Started |
-| 5 | Sketch dashboard (optional) | Designer | 1 | Dec 30 | Dec 31 | Jan 6 | Not Started |
-| 6 | Set up development environment | Developer | 0.5 | Dec 31 | Dec 31 | Jan 6 | Not Started |
-| 7 | Integrate public APIs | SE | 2 | Dec 31 | Jan 4 | Jan 6 | Not Started |
-| 8 | Build map, forecast table and warning display | Developer | 2 | Dec 31 | Jan 5 | Jan 6 | Not Started |
-| 9 | Prepare test scenarios | Tester | 1 | Dec 31 | Dec 31 | Jan 6 | Not Started |
-| 10 | Review map legend and warning clarity | Designer | 0.5 | Jan 5 | Jan 5 | Jan 6 | Not Started |
-| 11 | Test MVP and report defects | Tester | 1 | Jan 5 | Jan 6 | Jan 6 | Not Started |
-| 12 | Deploy MVP on free hosting | SE | 0.5 | Jan 5 | Jan 6 | Jan 6 | Not Started |
-| 13 | Lead final review and demo | PM | 0.5 | Jan 6 | Jan 6 | Jan 6 | Not Started |
+| 1 | Finalize and submit plan | PM | 0.5 | Dec 29 | Dec 29 | Before 08:00 Dec 30 | 🔵 In Progress |
+| 2 | Consolidate feature list | BA | 1 | Dec 29 | Dec 30 | Jan 6 | ⚪ Not Started |
+| 3 | Verify public APIs and data coverage | SE | 1 | Dec 29 | Dec 30 | Jan 6 | ⚪ Not Started |
+| 4 | Select stack with SE | Developer | 0.5 | Dec 30 | Dec 30 | Jan 6 | ⚪ Not Started |
+| 5 | Sketch dashboard (optional) | Designer | 1 | Dec 30 | Dec 31 | Jan 6 | ⚪ Not Started |
+| 6 | Set up development environment | Developer | 0.5 | Dec 31 | Dec 31 | Jan 6 | ⚪ Not Started |
+| 7 | Integrate public APIs | SE | 2 | Dec 31 | Jan 4 | Jan 6 | ⚪ Not Started |
+| 8 | Build map, forecast table and warning display | Developer | 2 | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started |
+| 9 | Prepare test scenarios | Tester | 1 | Dec 31 | Dec 31 | Jan 6 | ⚪ Not Started |
+| 10 | Review map legend and warning clarity | Designer | 0.5 | Jan 5 | Jan 5 | Jan 6 | ⚪ Not Started |
+| 11 | Test MVP and report defects | Tester | 1 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started |
+| 12 | Deploy MVP on free hosting | SE | 0.5 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started |
+| 13 | Lead final review and demo | PM | 0.5 | Jan 6 | Jan 6 | Jan 6 | ⚪ Not Started |
 
 **Estimated effort for 13 tasks** — 12 person-days including the optional mock-up, 11 without it.
 
