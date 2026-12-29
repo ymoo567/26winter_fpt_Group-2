@@ -2,7 +2,7 @@
 
 A one-month web project to help residents and visitors in Da Nang, Vietnam, check rainfall forecasts, identify flood-prone areas and see whether a warning applies to their location.
 
-**Stage** — Requirements gathering · **First MVP draft** — 6 January 2027  
+[Week 1 plan](docs/05-development/weekly-plan.md) due **before 08:00 on 30 Dec 2026** · **First MVP draft** — 6 January 2027  
 [Read the team discussion draft](./docs/01-intake/intent.md) · [BRD draft](docs/02-requirements/BRD.md) · [SDLC reference](https://github.com/ymoo567/SDLC-Prompt-Checklist)
 
 ## What should someone see before leaving home?
@@ -41,7 +41,7 @@ We adapt the [SDLC checklist workflow](https://github.com/ymoo567/SDLC-Prompt-Ch
 | Requirements | [BRD draft](docs/02-requirements/BRD.md) — Business Requirements Document (BRD) covering users, goals and scope | Business Analyst |
 | Analysis | `docs/03-analysis/` — Product Requirements Document (PRD) with priorities and acceptance criteria | Business Analyst + PM |
 | Design | `docs/04-design/` — Map mock-up, data sources and API decisions | Designer + Software Engineer |
-| Planning | `docs/05-development/` — Weekly tasks, owners and deadlines | PM |
+| Planning | [Week 1 plan](docs/05-development/weekly-plan.md) — Weekly tasks, owners and deadlines | PM |
 | Implementation | Working map, forecast and warning flow in the application code | Developer + Software Engineer |
 | Verification | `docs/07-verification/` — Test cases and demo results | Tester |
 
@@ -54,4 +54,4 @@ Use **Notion** for assignments and meeting notes, **GitHub** for code and review
 - [ ] Confirm the primary user and first demo scenario with the PO.
 - [ ] Check which sources cover Da Nang, their geographic detail and how often they update.
 - [ ] Decide which map layers can ship in the first draft and whether on-screen warnings are sufficient.
-- [ ] Record the decisions in the BRD and PRD, then assign tasks for the demo.
+- [ ] Confirm each estimate with its task owner. Keep the BRD and PRD as internal working notes.

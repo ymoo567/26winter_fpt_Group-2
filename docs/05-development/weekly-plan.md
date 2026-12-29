@@ -4,47 +4,50 @@
 
 **Goal** — Demonstrate the first MVP draft with an interactive Da Nang map and a seven-day rainfall forecast.
 
+**Plan submission** — Before 08:00 on Dec 30, 2026. [PO meeting notes](../02-requirements/interviews/SRC-001.md)
+
+Each PIC owns the output and can ask teammates for help. Roles and effort are proposed. The PM should confirm estimates with each PIC before submitting. The BA collects feature ideas from all six roles.
+
 ## Tasks
 
 Effort is in person-days. From and To indicate planned work dates. Due is the delivery deadline. SE stands for Software Engineer.
 
-| No. | Task | Assignee | Effort | From | To | Due | Status |
+| No. | Task | PIC | Effort | From | To | Due | Status |
 |---|---|---|---:|---|---|---|---|
-| 1 | Finalize Project Plan | PM | 0.5 | Dec 29 | Dec 29 | Dec 29 | In Progress |
-| 2 | Define Feature List | BA | 1 | Dec 29 | Dec 30 | Jan 6 | Not Started |
-| 3 | Prepare BRD & PRD | BA | 1.5 | Dec 30 | Dec 31 | Jan 6 | Not Started |
-| 4 | Create UI/UX Mock-up | Designer | 1.5 | Dec 30 | Dec 31 | Jan 6 | Not Started |
-| 5 | Research Public APIs & Data Sources | Software Engineer | 1 | Dec 29 | Dec 30 | Jan 6 | Not Started |
-| 6 | Select Tech Stack | Developer & SE | 0.5 | Dec 30 | Dec 30 | Jan 6 | Not Started |
-| 7 | Set Up Development Environment | Developer | 0.5 | Dec 31 | Dec 31 | Jan 6 | Not Started |
-| 8 | Develop Interactive Map & Dashboard | Developer | 2 | Dec 31 | Jan 4 | Jan 6 | Not Started |
-| 9 | Integrate Weather API & Data | Software Engineer | 2 | Dec 31 | Jan 4 | Jan 6 | Not Started |
-| 10 | Prepare Test Cases | Tester | 1 | Dec 31 | Dec 31 | Jan 6 | Not Started |
-| 11 | Review UI/UX | Designer | 0.5 | Jan 5 | Jan 5 | Jan 6 | Not Started |
-| 12 | Integrate & Deploy MVP | Developer & SE | 1 | Jan 5 | Jan 5 | Jan 6 | Not Started |
-| 13 | Test MVP & Report Bugs | Tester | 1 | Jan 5 | Jan 6 | Jan 6 | Not Started |
-| 14 | Final Review & Demo Preparation | PM | 1 | Jan 5 | Jan 6 | Jan 6 | Not Started |
+| 1 | Finalize and submit plan | PM | 0.5 | Dec 29 | Dec 29 | Before 08:00 Dec 30 | In Progress |
+| 2 | Consolidate feature list | BA | 1 | Dec 29 | Dec 30 | Jan 6 | Not Started |
+| 3 | Verify public APIs and data coverage | SE | 1 | Dec 29 | Dec 30 | Jan 6 | Not Started |
+| 4 | Select stack with SE | Developer | 0.5 | Dec 30 | Dec 30 | Jan 6 | Not Started |
+| 5 | Sketch dashboard (optional) | Designer | 1 | Dec 30 | Dec 31 | Jan 6 | Not Started |
+| 6 | Set up development environment | Developer | 0.5 | Dec 31 | Dec 31 | Jan 6 | Not Started |
+| 7 | Integrate public APIs | SE | 2 | Dec 31 | Jan 4 | Jan 6 | Not Started |
+| 8 | Build map, forecast table and warning display | Developer | 2 | Dec 31 | Jan 5 | Jan 6 | Not Started |
+| 9 | Prepare test scenarios | Tester | 1 | Dec 31 | Dec 31 | Jan 6 | Not Started |
+| 10 | Review map legend and warning clarity | Designer | 0.5 | Jan 5 | Jan 5 | Jan 6 | Not Started |
+| 11 | Test MVP and report defects | Tester | 1 | Jan 5 | Jan 6 | Jan 6 | Not Started |
+| 12 | Deploy MVP on free hosting | SE | 0.5 | Jan 5 | Jan 6 | Jan 6 | Not Started |
+| 13 | Lead final review and demo | PM | 0.5 | Jan 6 | Jan 6 | Jan 6 | Not Started |
 
 ## Weekly Milestones
 
 | Date | Milestone | Responsible |
 |---|---|---|
-| Dec 29 | Project Plan | PM |
+| Dec 29 | Confirm task owners and estimates | PM |
 | Dec 30 | Feature List, Tech Stack & Data Sources | BA, Developer, SE |
-| Dec 31 | Requirements, Mock-up & Environment Setup | BA, Designer, Developer |
+| Dec 31 | Test scenarios, optional mock-up and environment setup | Tester, Designer, Developer |
 | Jan 4 | Core Feature Development | Developer, SE |
-| Jan 5 | Integration, Deployment & Testing | Developer, SE, Tester |
+| Jan 5 | Integration, deployment preparation and testing | Developer, SE, Tester |
 | Jan 6 | MVP First Draft & PO Review | All Members |
 
 ## Expected Deliverables
 
 - [ ] Feature List
-- [ ] BRD & PRD Draft
 - [ ] UI/UX Mock-up (Optional)
 - [ ] Tech Stack Selection
 - [ ] Public API & Data Source List
 - [ ] MVP First Draft
-- [ ] Initial Test Results
+
+**Internal checks** — Record test results and flag any simulated data. Use the BRD and PRD as working notes.
 
 ## Task Status
 

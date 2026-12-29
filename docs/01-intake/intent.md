@@ -17,6 +17,14 @@ Imagine someone in Da Nang checking their phone before leaving home. Can they se
 
 Build a web app using public APIs and free hosting. The team can choose the tech stack. The first MVP draft is due on 6 Jan 2027.
 
+## Week 1 commitments
+
+The PM submits the [weekly plan](../05-development/weekly-plan.md) **before 08:00 on 30 Dec 2026**. Each task has one accountable role and an estimate to confirm with that role. By 6 Jan, bring a feature list, technology choice, public data sources and a working first draft. A simple mock-up is optional.
+
+## Map details discussed with the PO
+
+List zoom controls, a legend and distinct risk levels separately. The PO illustrated three levels and a banner for a possible event within six hours. The forecast horizon and thresholds remain open. Separate landslide susceptibility from flood risk. See the [meeting summary](../02-requirements/interviews/SRC-001.md).
+
 ## Additional map requirements
 
 - Show terrain elevation on the map so users can identify low-lying areas in Da Nang.

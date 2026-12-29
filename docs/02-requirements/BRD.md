@@ -2,7 +2,9 @@
 
 ## 1. Document control
 
-v0.2 · 29 Dec 2026 · Draft for review · BA maintains the document · Mike coordinates review with Gem.
+v0.3 · 29 Dec 2026 · Draft for review · BA maintains the document · Mike coordinates review with Gem.
+
+**v0.3** — Aligned scheduling and demo scope with [SRC-001](interviews/SRC-001.md). The checklist in §15 records the v0.2 review.
 
 **Revision from v0.1** — Added user scenarios, operating limits, recovery targets and a 20-item review. The six original requirement IDs are unchanged. New targets and policies are proposals for the team.
 
@@ -36,9 +38,13 @@ Proposed demo targets, pending PO review.
 
 The PO requested the map, forecast, flood information and warnings. Terrain and landslides are additional requirements awaiting release scheduling. Public alert delivery and automated evacuation advice are outside the proposed demo. ML/DL evaluation remains a month-long goal.
 
+**PO review package (6 Jan)** — Feature list, selected stack, public data sources and a working first draft. A simple mock-up is optional. BRD and PRD support internal planning. No separate SRS is expected this week.
+
 **First draft** — Demonstrate BR-006 and BR-001 together. Include BR-002 and BR-005 with verified coverage or clearly labeled simulations. Record which cases use samples. A simulation verifies presentation only. BR-003 and BR-004 remain in project scope even if deferred from the demo.
 
 **Operating boundary** — Cover only areas within Da Nang supported by the source. A city forecast must retain its city label when viewing a neighborhood. No street-level guarantee, individual safety determination or round-the-clock emergency service is offered.
+
+**Feature-list guidance** — Capture the seven-day table (BR-001), zoom and legend (BR-006), risk levels (BR-002) and a possible warning banner (BR-005). Three levels and a six-hour lead time were illustrative. Confirm the classification and data coverage before assigning operational meaning. Landslide risk came up in the demo discussion (SRC-001, 16:38). Its release date remains open.
 
 ## 6. Stakeholders and scenarios
 
@@ -71,7 +77,9 @@ Internal roles: PM coordinates scope, BA maintains evidence, designer checks lab
 
 ## 9. Constraints
 
-CON-001 — Public APIs. CON-002 — Free hosting. CON-003 — Six-person team, one month, first draft due 6 Jan 2027.
+CON-004 — Submit the [weekly plan](../05-development/weekly-plan.md) before 08:00 on 30 Dec 2026. Assign one accountable role to each task and confirm estimates with the owners (SRC-001, 22:14–27:14).
+
+CON-001 — Free public APIs. CON-002 — Free hosting. CON-003 — Six-person team, one month, first draft due 6 Jan 2027.
 
 **Data use and access (proposed)** — Use public environmental data and manual area selection. Avoid collecting precise user locations, personal profiles or participant names. Give viewers read-only access to the demo. Limit publishing rights to designated maintainers and keep credentials out of client code and version control.
 
