@@ -17,6 +17,11 @@ Imagine someone in Da Nang checking their phone before leaving home. Can they se
 
 Build a web app using public APIs and free hosting. The team can choose the tech stack. The first MVP draft is due on 6 Jan 2027.
 
+## Additional map requirements
+
+- Show terrain elevation on the map so users can identify low-lying areas in Da Nang.
+- Highlight areas at high risk of landslides and distinguish them from flood-risk areas.
+
 ## Ideas to discuss
 
 Choose one or two additions for the first draft.
