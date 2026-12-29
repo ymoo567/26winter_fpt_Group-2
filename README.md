@@ -1,1 +1,55 @@
-# 26winter_fpt
+# Da Nang Flood Watch
+
+A one-month web project to help residents and visitors in Da Nang, Vietnam, check rainfall forecasts, identify flood-prone areas and see whether a warning applies to their location.
+
+**Stage** — Requirements gathering · **First MVP draft** — 6 January 2027  
+[Read the team discussion draft](./docs/intend.md) · [SDLC reference](https://github.com/ymoo567/SDLC-Prompt-Checklist)
+
+## What should someone see before leaving home?
+
+| Question | Requested feature |
+| --- | --- |
+| Where is my neighborhood? | Explore an interactive map of Da Nang. |
+| How much rain is expected? | Check a seven-day rainfall forecast in a table. |
+| Which areas are prone to flooding? | Highlight flood-prone areas and explain what the map labels mean. |
+| Is there an active warning? | Show warnings for affected areas. |
+| Where is the low ground? | Use terrain elevation to identify low-lying areas. |
+| Where are landslides a concern? | Show landslide risk separately from flood risk. |
+
+These are requirements under discussion. The team and Product Owner (PO) will select the first release scope after checking public data coverage. The app will use public APIs and free hosting. The technology stack is still open.
+
+## First MVP walkthrough
+
+Proposed demo for **6 January**: select an area on the map, read its seven-day forecast and check the warning status. If the warning feed is unavailable, show **Data unavailable**. Reserve **No active warnings** for a successful check that returns none.
+
+Possible additions include a 24-hour rainfall chart and Vietnamese and English labels. Pick one or two enhancements only after the main flow works.
+
+## Data and prediction
+
+- Keep terrain, historical hazard areas, official warnings and experimental predictions visually distinct. Low elevation or a rain forecast alone cannot establish that flooding will occur.
+- Show the source and update time for each layer. Label sample data **Simulation**.
+- For the ML/DL comparison, first choose a target (river level or flood risk), a forecast horizon and observations for evaluation. Compare both models with a simple baseline on a later, unseen period.
+- Treat the prototype as a research demo. Refer to official warnings for safety decisions.
+
+## How the team works
+
+We adapt the [SDLC checklist workflow](https://github.com/ymoo567/SDLC-Prompt-Checklist/blob/HEAD/step-by-step-guidance.md) to a six-person team. The intake draft is available now. The remaining documents and folders below are proposed.
+
+| Phase | Output | Suggested lead |
+| --- | --- | --- |
+| Intake | [User needs and open questions](./docs/intend.md) | PM + team |
+| Requirements | `docs/02-requirements/` — Business Requirements Document (BRD) covering users, goals and scope | Business Analyst |
+| Analysis | `docs/03-analysis/` — Product Requirements Document (PRD) with priorities and acceptance criteria | Business Analyst + PM |
+| Design | `docs/04-design/` — Map mock-up, data sources and API decisions | Designer + Software Engineer |
+| Planning | `docs/05-development/` — Weekly tasks, owners and deadlines | PM |
+| Implementation | Working map, forecast and warning flow in the application code | Developer + Software Engineer |
+| Verification | `docs/07-verification/` — Test cases and demo results | Tester |
+
+Use **Notion** for assignments and meeting notes, **GitHub** for code and reviewed documentation, and **Google Drive** for datasets, model files and slides.
+
+## Next decisions
+
+- [ ] Confirm the primary user and first demo scenario with the PO.
+- [ ] Check which sources cover Da Nang, their geographic detail and how often they update.
+- [ ] Decide which map layers can ship in the first draft and whether on-screen warnings are sufficient.
+- [ ] Record the decisions in the BRD and PRD, then assign tasks for the demo.
