@@ -7,3 +7,7 @@
 - **Official warning** — A notice from an identified authority for an affected area and time.
 - **Simulation** — Sample or replayed data used for a demonstration.
 - **MVP** — Minimum viable product. The first draft is a review milestone.
+
+- **Estimated risk** — Experimental outlook for a stated area and time window. Official warning status is tracked independently.
+- **Unknown (No data)** — Missing, stale or insufficient inputs prevent classification. Never display this as Low.
+- **Observed extent** — Area reported or detected as flooded at a specified time, distinct from long-term susceptibility.

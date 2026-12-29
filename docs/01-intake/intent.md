@@ -30,24 +30,16 @@ List zoom controls, a legend and distinct risk levels separately. The PO illustr
 - Show terrain elevation on the map so users can identify low-lying areas in Da Nang.
 - Highlight areas at high risk of landslides and distinguish them from flood-risk areas.
 
-## Ideas to discuss
+## Team proposal · SRC-004
 
-Choose one or two additions for the first draft.
-
-| User question | Feature idea |
-| --- | --- |
-| What about my neighborhood? | Tap an area to see its forecast and warnings together. |
-| When is the heaviest rain expected today? | Show an hourly rainfall chart for the next 24 hours. |
-| Is this warning still current? | Show the source, issue time and expiry if available. |
-| What do the map colors mean? | Add a legend with text labels and a separate “Data unavailable” state. |
-| Can I read this as a visitor? | Offer Vietnamese and English labels. |
+Review the [20 prioritized features and seven benchmarks](../02-requirements/feature-list.md). The proposed core includes search, area details, current rainfall, estimates, the legend and source freshness. Use manual selection by default. Device location is optional and requires permission. Hourly charts and bilingual labels remain unranked ideas.
 
 ## Questions for the team and PO
 
 1. Who should we design for first, and what decision are they trying to make?
 2. Does “at risk” mean historically flood-prone, currently under warning, or predicted to flood? Which can we support with public data?
 3. Is an on-screen warning enough for the first draft? Should we add notifications later?
-4. For the one-month ML/DL goal, should we predict river level or flood risk? What observations can we use to check the result?
+4. For the one-month ML/DL goal, can we estimate local flood risk directly or use river level as an intermediate target? What observations can we use to check the result?
 
 Keep historical risk, official warnings and experimental predictions clearly labeled. A seven-day rain forecast alone does not establish flood risk. Label sample data as a simulation.
 

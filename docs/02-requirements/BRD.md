@@ -2,7 +2,9 @@
 
 ## 1. Document control
 
-v0.3 · 29 Dec 2026 · Draft for review · BA maintains the document · Mike coordinates review with Gem.
+v0.4 · 29 Dec 2026 · Draft for review · BA maintains the document · Mike coordinates review with Gem.
+
+**v0.4** — Added proposed BR-007 through BR-013 from the [team feature list](feature-list.md) (SRC-004). The previous checklist score has not been reassessed for this revision.
 
 **v0.3** — Aligned scheduling and demo scope with [SRC-001](interviews/SRC-001.md). The checklist in §15 records the v0.2 review.
 
@@ -42,6 +44,8 @@ The PO requested the map, forecast, flood information and warnings. Terrain and 
 
 **First draft** — Demonstrate BR-006 and BR-001 together. Include BR-002 and BR-005 with verified coverage or clearly labeled simulations. Record which cases use samples. A simulation verifies presentation only. BR-003 and BR-004 remain in project scope even if deferred from the demo.
 
+**One-month proposal** — F01–F10 are the proposed core. F11–F17 are recommended and F18–F20 optional. Device location and saved alerts require a separate privacy review. The Jan 6 walkthrough does not require a validated model. Terrain and landslide layers remain separate requests.
+
 **Operating boundary** — Cover only areas within Da Nang supported by the source. A city forecast must retain its city label when viewing a neighborhood. No street-level guarantee, individual safety determination or round-the-clock emergency service is offered.
 
 **Feature-list guidance** — Capture the seven-day table (BR-001), zoom and legend (BR-006), risk levels (BR-002) and a possible warning banner (BR-005). Three levels and a six-hour lead time were illustrative. Confirm the classification and data coverage before assigning operational meaning. Landslide risk came up in the demo discussion (SRC-001, 16:38). Its release date remains open.
@@ -69,11 +73,25 @@ Internal roles: PM coordinates scope, BA maintains evidence, designer checks lab
 | BR-005 | Users shall be able to check warning status for an affected area. | AC-005 — Replay all three MET-002 cases and verify area, source and status. |
 | BR-006 | Users shall be able to explore Da Nang on an interactive map. | AC-006 — Select two areas and verify the displayed location matches each selection. |
 
+### Proposed additions for PO review
+
+| ID | Requirement | Acceptance check |
+|---|---|---|
+| BR-007 | Users shall be able to view estimated future flood risk for a selected area. | AC-007 — Verify area, issue time and forecast window against a test case. Evaluate model skill separately. |
+| BR-008 | Users shall be able to interpret risk through a labeled color legend. | AC-008 — Test Low, Medium, High and Unknown. Missing inputs must never yield Low. |
+| BR-009 | Users shall be able to check the latest available rainfall. | AC-009 — Compare amount, units, period and measured or estimated status with the provider. |
+| BR-010 | Users shall be able to find Da Nang locations by name. | AC-010 — Try a known place and an unmatched query. Verify selection or an explicit no-match result. |
+| BR-011 | Users shall be able to inspect local conditions for the selected area. | AC-011 — Switch areas and check rainfall, risk and forecast context for stale values. |
+| BR-012 | Users shall be able to distinguish elevated estimated risk from an official warning. | AC-012 — Test high estimated risk with no active official warning and with an unavailable official feed. Keep both statuses visible. |
+| BR-013 | Users shall be able to check data provenance and freshness. | AC-013 — Inspect provider and update time for each layer. Test missing and stale data. |
+
 ## 8. Business rules
 
 - BRU-001 — Distinguish historical susceptibility, official warnings and model estimates. Rainfall alone cannot establish a flood warning.
 - BRU-002 — Show missing or stale information as unavailable. A failed check cannot establish that no warning is active.
 - BRU-003 — Label simulations and identify the source and time of each observation or forecast where available.
+
+- BRU-004 — Use Unknown when the risk estimate lacks valid inputs. An unavailable official feed is a separate state. A seven-day rainfall forecast implies no specific risk horizon.
 
 ## 9. Constraints
 
@@ -103,6 +121,8 @@ Before publishing a layer, record publisher, dataset version, geographic scope, 
 
 | Requirements | Objective | Need | Source |
 |---|---|---|---|
+| BR-007, BR-009, BR-010, BR-011 | BO-001 | SN-001, SN-002 | SRC-004 |
+| BR-008, BR-012, BR-013 | BO-002 | SN-001, SN-002 | SRC-004 |
 | BR-001, BR-002, BR-006 | BO-001 | SN-001, SN-002 | SRC-001 |
 | BR-003, BR-004 | BO-001 | SN-002 | SRC-002 |
 | BR-005 | BO-002 | SN-001 | SRC-001 |
@@ -116,6 +136,13 @@ Before publishing a layer, record publisher, dataset version, geographic scope, 
 | BR-004 | Avoid confusing different hazards | Check independent landslide coverage and labels. |
 | BR-005 | Distinguish a warning from missing information | Verify issuer, expiry and outage handling. |
 | BR-006 | Tie information to the intended place | Test two selections against source boundaries. |
+| BR-007 | Anticipate local risk | Check rainfall, river, terrain and event history from 2020 where available. |
+| BR-008 | Prevent false reassurance | Exercise all four display states. |
+| BR-009 | Explain present conditions | Verify observation latency and coverage. |
+| BR-010 | Find an unfamiliar destination | Check place-name coverage. |
+| BR-011 | Avoid location mismatches | Compare geographic resolution across feeds. |
+| BR-012 | Identify who issued an alert | Test independent estimate and authority states. |
+| BR-013 | Judge data freshness | Verify timestamps and expiry rules. |
 
 BO-004 links BR-002 and BR-005 to SN-001 and SN-002 (SRC-001, SRC-002). The pilot target is a team proposal.
 
@@ -128,10 +155,11 @@ Suggested owners and review dates, not confirmed assignments.
 | OQ-001 | Which user and flood-risk definition take priority? | BA + PO | 30 Dec 2026 |
 | OQ-002 | Which sources support each layer, elevation reference and freshness limit? | Software engineer | 31 Dec 2026 |
 | OQ-003 | Include terrain and landslides on 6 Jan? Is an on-screen warning enough? | PM + PO | 31 Dec 2026 |
-| OQ-004 | Predict water level or flood risk? Which horizon and observations support evaluation? | Developer + software engineer | 6 Jan 2027 |
+| OQ-004 | Can local risk be estimated directly or via river level? Confirm in-house AI scope, horizon, thresholds and validation observations. | Developer + software engineer | 6 Jan 2027 |
 | OQ-005 | Confirm sponsor, publisher contacts and pilot participants. | PM | 31 Dec 2026 |
 | OQ-006 | Which local publication, attribution and privacy conditions apply? | BA + PM | 4 Jan 2027 |
 | OQ-007 | Approve targets, access rules and fallback procedure after rehearsal? | PO + Tester | 5 Jan 2027 |
+| OQ-008 | Which F01–F10 items can be demonstrated by Jan 6 and which require later validation? | BA + PO | 31 Dec 2026 |
 
 ## 13. Glossary and references
 

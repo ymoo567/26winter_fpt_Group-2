@@ -15,7 +15,7 @@ Effort is in person-days. From and To indicate planned work dates. Due is the de
 | No. | Task | PIC | Effort | From | To | Due | Status |
 |---|---|---|---:|---|---|---|---|
 | 1 | Finalize and submit plan | PM | 0.5 | Dec 29 | Dec 29 | Before 08:00 Dec 30 | 🔵 In Progress |
-| 2 | Consolidate feature list | BA | 1 | Dec 29 | Dec 30 | Jan 6 | ⚪ Not Started |
+| 2 | Review [F01–F20](../02-requirements/feature-list.md) with the PO | BA | 1 | Dec 29 | Dec 30 | Jan 6 | 🟠 In Review |
 | 3 | Verify public APIs and data coverage | SE | 1 | Dec 29 | Dec 30 | Jan 6 | ⚪ Not Started |
 | 4 | Select stack with SE | Developer | 0.5 | Dec 30 | Dec 30 | Jan 6 | ⚪ Not Started |
 | 5 | Sketch dashboard (optional) | Designer | 1 | Dec 30 | Dec 31 | Jan 6 | ⚪ Not Started |
@@ -30,6 +30,13 @@ Effort is in person-days. From and To indicate planned work dates. Due is the de
 
 **Estimated effort for 13 tasks** — 12 person-days including the optional mock-up, 11 without it.
 
+## Demo checks
+
+- **BA / PM** — Confirm which of the ten proposed core features fit the first draft. Record deferred items.
+- **SE** — Check map and weather access, gauges and historical flood coverage from 2020 where available. Report gaps before choosing an AI horizon.
+- **Developer / Designer** — Show a selected area, seven-day rainfall table, legend, source time and separate estimated and official warning states. Label sample data.
+- **Tester** — Confirm missing risk inputs show Unknown, an offline warning feed shows Unavailable, and neither implies safety.
+
 ## Weekly Milestones
 
 | Date | Milestone | Responsible |
@@ -43,7 +50,7 @@ Effort is in person-days. From and To indicate planned work dates. Due is the de
 
 ## Expected Deliverables
 
-- [ ] Feature List
+- [ ] [Feature list](../02-requirements/feature-list.md) reviewed with PO
 - [ ] UI/UX Mock-up (Optional)
 - [ ] Tech Stack Selection
 - [ ] Public API & Data Source List
