@@ -12,8 +12,8 @@ Each row has a lead for coordination and teammates who share the work. Proposed 
 
 | No. | Task | Lead | Contributors | Effort | From | To | Due | Status | Notes |
 |---|---|---|---|---:|---|---|---|---|---|
-| 1 | Finalize and submit the plan | PM | All roles | 0.5 | Dec 29 | Dec 29 | Before 08:00 Dec 30 | 🟢 Done | Track changes here. |
-| 2 | Confirm the [feature list (M01–M15)](../02-requirements/feature-list.md) with the team and share it with the PO | BA | All roles | 1 | Dec 29 | Jan 6 | Daily before 08:00 ICT, Dec 31–Jan 6 | 🟠 In Review | Agree on the Week 1 subset by Dec 30. Post the agreed list in the group chat each morning. |
+| 1 | Finalize and submit the plan | PM | All roles | 0.5 | Dec 29 | Dec 29 | Before 08:00 Dec 30 | 🟢 Done | Initial submission complete. The PM continues daily plan reporting as described below. |
+| 2 | Finalize the [feature list (M01–M15)](../02-requirements/feature-list.md) with the team and submit it once to the PO | BA | All roles | 1 | Dec 29 | Dec 30 | Before 08:00 ICT on Dec 31 | 🟠 In Review | Confirm the final selection with the team on Dec 30. Post it in the PO group chat on Dec 31 before 08:00 Da Nang time. |
 | 3 | Verify public APIs and collect Da Nang rainfall | SE | Developer, BA | TBD | Dec 29 | Jan 4 | Jan 6 | 🔵 In Progress | Share a real sample early. Record source, area, dates, units, time zone and gaps. |
 | 4 | Build the flood-event list | BA | PM, Tester | TBD | Dec 30 | Jan 4 | Jan 6 | ⚪ Not Started | Record date, area and source link for every event. Merge duplicates and flag uncertainty. |
 | 5 | Draft and refine [user stories](../03-analysis/user-stories.md) | BA | Designer, Tester | TBD | Dec 30 | Dec 30 | Dec 30 | 🟠 In Review | After design review, check [acceptance criteria](../03-analysis/refined-user-stories.md) against the screens. |
@@ -53,7 +53,7 @@ For each analysis, state the question, method and reason, assumptions, result an
 
 ## Tracking
 
-**Daily BA update (task 2)** — Before 08:00 Da Nang time each day, share the latest team-agreed feature list in the PO group chat. Highlight changes since yesterday or write “No changes” and include the list link. Keep pending proposals separate. Record the latest post date and message link in Notes.
+**Daily plan report (PM)** — Each day, update the weekly plan with the latest task statuses, schedule changes and blockers. Share a screenshot of the updated plan with the PO.
 
 Update Status and Notes with evidence links, gaps and next steps. Append new work only when needed for these outputs. Design and testing are part of the tasks above. Model training starts in Week 2.
 
