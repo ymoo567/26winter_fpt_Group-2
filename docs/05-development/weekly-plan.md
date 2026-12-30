@@ -13,7 +13,7 @@ Effort is in person-days. From and To are planned work dates. Due is the deadlin
 | No. | Task | PIC | Effort | From | To | Due | Status | Notes |
 |---|---|---|---:|---|---|---|---|---|
 | 1 | Finalize and submit plan | PM | 0.5 | Dec 29 | Dec 29 | Before 08:00 Dec 30 | 🟢 Done | Initial plan sent |
-| 2 | Share [F01–F12](../02-requirements/feature-list.md) with PO | BA | 1 | Dec 29 | Dec 31 | Before 08:00 ICT on Dec 31 | 🟠 In Review | Subject to data review |
+| 2 | Share [F01–F13](../02-requirements/feature-list.md) with PO | BA | 1 | Dec 29 | Dec 31 | Before 08:00 ICT on Dec 31 | 🟠 In Review | Subject to data review |
 | 3 | Verify APIs and collect rainfall | SE | TBD | Dec 29 | Jan 4 | Jan 6 | 🔵 In Progress | Share sample early |
 | 4 | Select stack with SE | Developer | 0.5 | Dec 30 | Dec 30 | Jan 6 | ⚪ Not Started | Agree on data fields |
 | 5 | Review dashboard mock-up | Designer | TBD | Dec 30 | Dec 30 | Dec 30 | 🟠 In Review | Languages and legend |
@@ -32,7 +32,7 @@ Effort is in person-days. From and To are planned work dates. Due is the deadlin
 
 - **6–9** — Start with the local prototype. For Jan 6, select one area, show seven daily rainfall bars and keep warning status separate from risk estimates. Verify real rainfall against its source.
 
-- **2** — Team discussion is complete. BA posts the current proposal once in the PO group chat on Dec 31 before 08:00. The seven core features (F01–F07) and five additions (F08–F12) cover the month and may change after data review.
+- **2** — The team discussed F01–F12. F13 is proposed for review. BA posts the current proposal once in the PO group chat on Dec 31 before 08:00. The seven core features (F01–F07) and six additions (F08–F13) cover the month and may change after data review.
 - **3, 7–8** — Share a real rainfall sample early. Label simulated warnings clearly.
 - **5, 13** — Designer checks the map legend and warnings on Jan 5. Tester verifies displayed values against the cleaned data.
 - **10–12** — Record each event’s date, area and source. Remove duplicates, align local dates and units, and distinguish missing values from zero. BA and SE review the prediction target together.
