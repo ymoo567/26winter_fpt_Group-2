@@ -12,23 +12,30 @@ Each person in charge (PIC) owns the output and can ask teammates for help. Role
 
 Effort is in person-days. From and To indicate planned work dates. Due is the delivery deadline. SE stands for Software Engineer.
 
-| No. | Task | PIC | Effort | From | To | Due | Status |
-|---|---|---|---:|---|---|---|---|
-| 1 | Finalize and submit plan | PM | 0.5 | Dec 29 | Dec 29 | Before 08:00 Dec 30 | 🟢 Done |
-| 2 | Review [F01–F20](../02-requirements/feature-list.md) with the PO | BA | 1 | Dec 29 | Dec 30 | Jan 6 | 🟠 In Review |
-| 3 | Verify public APIs and data coverage | SE | 1 | Dec 29 | Dec 30 | Jan 6 | 🔵 In Progress |
-| 4 | Select stack with SE | Developer | 0.5 | Dec 30 | Dec 30 | Jan 6 | ⚪ Not Started |
-| 5 | Sketch dashboard (optional) | Designer | 1 | Dec 30 | Dec 31 | Jan 6 | ⚪ Not Started |
-| 6 | Set up development environment | Developer | 0.5 | Dec 31 | Dec 31 | Jan 6 | ⚪ Not Started |
-| 7 | Integrate public APIs | SE | 2 | Dec 31 | Jan 4 | Jan 6 | ⚪ Not Started |
-| 8 | Build map, forecast table and warning display | Developer | 2 | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started |
-| 9 | Prepare test scenarios | Tester | 1 | Dec 31 | Dec 31 | Jan 6 | ⚪ Not Started |
-| 10 | Review map legend and warning clarity | Designer | 0.5 | Jan 5 | Jan 5 | Jan 6 | ⚪ Not Started |
-| 11 | Test MVP and report defects | Tester | 1 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started |
-| 12 | Deploy MVP on free hosting | SE | 0.5 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started |
-| 13 | Lead final review and demo | PM | 0.5 | Jan 6 | Jan 6 | Jan 6 | ⚪ Not Started |
+| No. | Task | PIC | Effort | From | To | Due | Status | Notes |
+|---|---|---|---:|---|---|---|---|---|
+| 1 | Finalize and submit plan | PM | 0.5 | Dec 29 | Dec 29 | Before 08:00 Dec 30 | 🟢 Done |  |
+| 2 | Review [F01–F20](../02-requirements/feature-list.md) with the PO | BA | 1 | Dec 29 | Dec 30 | Jan 6 | 🟠 In Review |  |
+| 3 | Verify public APIs and data coverage | SE | 1 | Dec 29 | Dec 30 | Jan 6 | 🔵 In Progress |  |
+| 4 | Select stack with SE | Developer | 0.5 | Dec 30 | Dec 30 | Jan 6 | ⚪ Not Started |  |
+| 5 | Sketch dashboard (optional) | Designer | 1 | Dec 30 | Dec 31 | Jan 6 | ⚪ Not Started |  |
+| 6 | Set up development environment | Developer | 0.5 | Dec 31 | Dec 31 | Jan 6 | ⚪ Not Started |  |
+| 7 | Integrate public APIs | SE | 2 | Dec 31 | Jan 4 | Jan 6 | ⚪ Not Started |  |
+| 8 | Build map, forecast table and warning display | Developer | 2 | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started |  |
+| 9 | Prepare test scenarios | Tester | 1 | Dec 31 | Dec 31 | Jan 6 | ⚪ Not Started |  |
+| 10 | Review map legend and warning clarity | Designer | 0.5 | Jan 5 | Jan 5 | Jan 6 | ⚪ Not Started |  |
+| 11 | Test MVP and report defects | Tester | 1 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started |  |
+| 12 | Deploy MVP on free hosting | SE | 0.5 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started |  |
+| 13 | Lead final review and demo | PM | 0.5 | Jan 6 | Jan 6 | Jan 6 | ⚪ Not Started |  |
+| 14 | Prepare user stories | BA | TBD | Dec 30 | Dec 30 | Dec 30 | 🟠 In Review | [Stories](../03-analysis/user-stories.md) · Check both resident groups. |
+| 15 | Create UML and architecture diagrams | SE | TBD | Dec 30 | Dec 30 | Dec 30 | 🟠 In Review | [Diagrams](../04-design/architecture.md) · Check the mock-up flow. |
+| 16 | Refine user stories | BA | TBD | Dec 30 | Dec 30 | Dec 30 | 🟠 In Review | [Acceptance criteria](../03-analysis/refined-user-stories.md) · Review after 14–15. |
+| 17 | Update UI/UX mock-up | Designer | TBD | Dec 30 | Dec 30 | Dec 30 | 🟠 In Review | Review language selection and missing-data states. |
+| 18 | Prepare development plan | PM | TBD | Dec 30 | Dec 30 | Dec 30 | 🟠 In Review | [Plan](dev_plan.md) · Align with reviewed stories. |
+| 19 | Break down development tasks | PM | TBD | Dec 30 | Dec 30 | Dec 30 | 🟠 In Review | [Task files](../dev_tasks/) · Check dependencies and owners. |
+| 20 | Review development tasks | PM | TBD | Dec 30 | Dec 30 | Dec 30 | ⚪ Not Started | Collect team feedback and record decisions before implementation. |
 
-**Estimated effort for 13 tasks** — 12 person-days including the optional mock-up, 11 without it.
+**Estimated effort for tasks 1–13** — 12 person-days including the optional mock-up, 11 without it. Estimates for tasks 14–20 are pending PIC confirmation.
 
 ## Demo checks
 
@@ -42,7 +49,7 @@ Effort is in person-days. From and To indicate planned work dates. Due is the de
 | Date | Milestone | Responsible |
 |---|---|---|
 | Dec 29 | Confirm task owners and estimates | PM |
-| Dec 30 | Feature List, Tech Stack & Data Sources | BA, Developer, SE |
+| Dec 30 | Feature list, tech stack, data sources and review of tasks 14–20 | BA, Developer, SE, Designer, PM |
 | Dec 31 | Test scenarios, optional mock-up and environment setup | Tester, Designer, Developer |
 | Jan 4 | Core Feature Development | Developer, SE |
 | Jan 5 | Integration, deployment preparation and testing | Developer, SE, Tester |
