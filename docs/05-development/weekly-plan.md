@@ -13,7 +13,7 @@ Each row has a lead for coordination and teammates who share the work. Proposed 
 | No. | Task | Lead | Contributors | Effort | From | To | Due | Status | Notes |
 |---|---|---|---|---:|---|---|---|---|---|
 | 1 | Finalize and submit the plan | PM | All roles | 0.5 | Dec 29 | Dec 29 | Before 08:00 Dec 30 | 🟢 Done | Initial submission complete. The PM continues daily plan reporting as described below. |
-| 2 | Finalize the [feature list (M01–M15)](../02-requirements/feature-list.md) with the team and submit it once to the PO | BA | All roles | 1 | Dec 29 | Dec 30 | Before 08:00 ICT on Dec 31 | 🟠 In Review | Confirm the final selection with the team on Dec 30. Post it in the PO group chat on Dec 31 before 08:00 Da Nang time. |
+| 2 | Share the team’s current [feature list (M01–M15)](../02-requirements/feature-list.md) with the PO | BA | All roles | 1 | Dec 29 | Dec 31 | Before 08:00 ICT on Dec 31 | 🟠 In Review | Team discussion complete. Post the current list once in the PO group chat. Some features may change after the team reviews the full dataset. |
 | 3 | Verify public APIs and collect Da Nang rainfall | SE | Developer, BA | TBD | Dec 29 | Jan 4 | Jan 6 | 🔵 In Progress | Share a real sample early. Record source, area, dates, units, time zone and gaps. |
 | 4 | Build the flood-event list | BA | PM, Tester | TBD | Dec 30 | Jan 4 | Jan 6 | ⚪ Not Started | Record date, area and source link for every event. Merge duplicates and flag uncertainty. |
 | 5 | Draft and refine [user stories](../03-analysis/user-stories.md) | BA | Designer, Tester | TBD | Dec 30 | Dec 30 | Dec 30 | 🟠 In Review | After design review, check [acceptance criteria](../03-analysis/refined-user-stories.md) against the screens. |
