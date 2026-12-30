@@ -4,7 +4,7 @@
 
 v0.6 · 30 Dec 2026 · Draft for review · BA maintains the document · Mike coordinates review with Gem.
 
-**v0.6** — [M01–M15](feature-list.md) govern demo scope. See [item-level coverage](../03-analysis/traceability-matrix.md). Original IDs remain stable.
+**v0.6** — [F01–F12](feature-list.md) govern demo scope. See [item-level coverage](../03-analysis/traceability-matrix.md). Original IDs remain stable.
 
 **v0.5** — Updated resident profiles from SRC-006. See [software requirements](SRS.md) and [traceability](../03-analysis/traceability-matrix.md). No new operational warning or routing authority is assumed.
 
