@@ -15,7 +15,7 @@ Effort is in person-days. From and To indicate planned work dates. Due is the de
 | No. | Task | PIC | Effort | From | To | Due | Status | Notes |
 |---|---|---|---:|---|---|---|---|---|
 | 1 | Finalize and submit plan | PM | 0.5 | Dec 29 | Dec 29 | Before 08:00 Dec 30 | 🟢 Done |  |
-| 2 | Review the [15 mockup items (M01–M15)](../02-requirements/feature-list.md) with the PO | BA | 1 | Dec 29 | Dec 30 | Jan 6 | 🟠 In Review |  |
+| 2 | Review the [feature list (F01–F15)](../02-requirements/feature-list.md) with the PO using the mockup to illustrate each feature | BA | 1 | Dec 29 | Dec 30 | Jan 6 | 🟠 In Review |  |
 | 3 | Verify public APIs and data coverage | SE | 1 | Dec 29 | Dec 30 | Jan 6 | 🔵 In Progress |  |
 | 4 | Select stack with SE | Developer | 0.5 | Dec 30 | Dec 30 | Jan 6 | ⚪ Not Started |  |
 | 5 | Sketch dashboard (optional) | Designer | 1 | Dec 30 | Dec 31 | Jan 6 | ⚪ Not Started |  |
@@ -39,9 +39,9 @@ Effort is in person-days. From and To indicate planned work dates. Due is the de
 
 ## Demo checks
 
-- **BA / PM** — Review [M01–M15](../02-requirements/feature-list.md) and [deferred work](../02-requirements/backlog.md). Confirm PO scope.
+- **BA / PM** — Review [F01–F15](../02-requirements/feature-list.md) and [deferred work](../02-requirements/backlog.md) with the PO. Confirm which features belong in the demo.
 - **SE** — Check map and weather access, gauges and historical flood coverage from 2020 where available. Report gaps before choosing an AI horizon.
-- **Developer / Designer** — Show M01–M09 with labeled estimates, source time, rainfall bars and a companion table. Isolate M10–M15 as a simulation.
+- **Developer / Designer** — Use F01–F09 to design the main flow (M01–M09) with labeled estimates, source time, rainfall bars and a companion table. Keep F10–F15 in a separate simulation (M10–M15).
 - **Tester** — Confirm missing risk inputs show Unknown, an offline warning feed shows Unavailable, and neither implies safety.
 
 ## Weekly Milestones
@@ -57,7 +57,7 @@ Effort is in person-days. From and To indicate planned work dates. Due is the de
 
 ## Expected Deliverables
 
-- [ ] [Mockup feature list (M01–M15)](../02-requirements/feature-list.md) reviewed with PO · [Retained and deferred work](../02-requirements/backlog.md)
+- [ ] [Feature list (F01–F15)](../02-requirements/feature-list.md) reviewed with PO · [Retained and deferred work](../02-requirements/backlog.md)
 - [ ] UI/UX Mock-up (Optional)
 - [ ] Tech Stack Selection
 - [ ] Public API & Data Source List
