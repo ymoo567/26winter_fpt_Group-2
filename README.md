@@ -5,16 +5,18 @@ A one-month web project to help local Vietnamese and foreign residents in Da Nan
 [Week 1 plan](docs/05-development/weekly-plan.md) due **before 08:00 on 30 Dec 2026** · **First MVP draft** — 6 January 2027  
 [Read the team discussion draft](./docs/01-intake/intent.md) · [BRD draft](docs/02-requirements/BRD.md) · [SDLC reference](https://github.com/ymoo567/SDLC-Prompt-Checklist)
 
-## [Mobile walkthrough · 15 items](docs/02-requirements/feature-list.md)
+## Feature list → Mobile mockup
 
-| Stage | What to review |
-|---|---|
-| First launch · M01–M03 | Choose a language and area or skip setup. |
-| Overview · M04–M07 | Check estimated risk, three daily levels, seven rainfall bars and another area. |
-| Rising risk · M08–M10 | Read the changing header and one action. Preview a sample route. |
-| High scenario · M11–M15 | Inspect the simulated transition, time, route, shelter and flooded-outside branch. |
+The [feature list (F01–F15)](docs/02-requirements/feature-list.md) defines the proposed functions for the demo. The mobile mockup illustrates how residents use them. Each feature and its corresponding mockup item share the same number, such as F06 and M06 for the seven-day rainfall forecast.
 
-For January 6, start with the area and rainfall flow. Enter emergency scenarios only through demo controls. The 15 items follow the Korean mockup in screen order.
+| Features | Mockup items | What to review |
+|---|---|---|
+| F01–F03 · Language and location | M01–M03 | Choose a language and area or skip setup. |
+| F04–F07 · Flood risk and rainfall | M04–M07 | Check current risk, the three-day outlook and seven days of rainfall. Switch areas on the map or list. |
+| F08–F10 · Warnings and preparation | M08–M10 | Review the changing header and priority action. Preview a sample route. |
+| F11–F15 · Evacuation and shelter guidance | M11–M15 | Explore the simulated route, flood onset time, shelter and flooded-street scenario. |
+
+For January 6, start with the area and rainfall flow. Enter emergency scenarios only through demo controls.
 
 The [original proposal](https://github.com/ymoo567/26winter_fpt_Group-2/blob/8d60e7b247d6d35017d085b9d14fd993151c492d/docs/02-requirements/feature-list.md) compares seven services and ranks 20 features (F01–F20) as 10 Must Have, 7 Should Have and 3 Could Have. The [backlog](docs/02-requirements/backlog.md) shows what the demo includes and what the team deferred.
 
@@ -29,7 +31,7 @@ The [original proposal](https://github.com/ymoo567/26winter_fpt_Group-2/blob/8d6
 
 Follow the teaching workflow before starting a task.
 
-1. Start with the [BRD](docs/02-requirements/BRD.md) and [15 screen items](docs/02-requirements/feature-list.md). SRS and SAP are optional background.
+1. Read the [BRD](docs/02-requirements/BRD.md) and [feature list (F01–F15)](docs/02-requirements/feature-list.md), then check the mockup against each feature. SRS and SAP are optional background.
 2. Compare [initial stories](docs/03-analysis/user-stories.md) with the [4+1 architecture diagrams](docs/04-design/architecture.md).
 3. Review [refined stories](docs/03-analysis/refined-user-stories.md) and [traceability](docs/03-analysis/traceability-matrix.md).
 4. Open the [development plan](docs/05-development/dev_plan.md), review the [individual tasks](docs/dev_tasks/) and use the [test plan](docs/07-verification/test-plan.md).
