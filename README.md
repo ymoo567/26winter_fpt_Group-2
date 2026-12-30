@@ -14,7 +14,9 @@ A one-month web project to help local Vietnamese and foreign residents in Da Nan
 | Rising risk · M08–M10 | Read the changing header and one action. Preview a sample route. |
 | High scenario · M11–M15 | Inspect the simulated transition, time, route, shelter and flooded-outside branch. |
 
-For January 6, start with the area and rainfall flow. Enter emergency scenarios only through demo controls. These 15 items define the design review. [Deferred work](docs/02-requirements/backlog.md) preserves earlier requests.
+For January 6, start with the area and rainfall flow. Enter emergency scenarios only through demo controls. The 15 items follow the Korean mockup in screen order.
+
+The [original proposal](https://github.com/ymoo567/26winter_fpt_Group-2/blob/8d60e7b247d6d35017d085b9d14fd993151c492d/docs/02-requirements/feature-list.md) compares seven services and ranks 20 features (F01–F20) as 10 Must Have, 7 Should Have and 3 Could Have. The [backlog](docs/02-requirements/backlog.md) shows what the demo includes and what the team deferred.
 
 ## Data and prediction
 
