@@ -2,16 +2,18 @@
 
 **Designer · Review only · Awaiting review**
 
-[Plan](../05-development/dev_plan.md) · [US-008](../03-analysis/refined-user-stories.md#us-008) · [D01 D02](../04-design/architecture.md) · [TC-008](../07-verification/test-plan.md)
+[Development plan](../05-development/dev_plan.md) · [Matrix](../03-analysis/traceability-matrix.md) · [Test plan](../07-verification/test-plan.md)
 
-**Inputs** — FR-008 · F17 F20 · Prerequisite tasks 007.
+**Prerequisites** — 007
 
-Annotate the flow and review copy with the PO. Exclude live calls, notifications, turn instructions and route caching from the release. Capture evidence needed for future approval.
+Specify transitions and copy with the developer. Keep the sample route isolated from device services and use an explicit scenario trigger.
 
-## Verification
+## Review checks
 
-- [ ] Enter the preview explicitly and test back, stop and the flooded-road branch. All sample screens retain a simulation label. The user can leave the preview. A simulated high state cannot initiate real navigation or a call.
-- [ ] The cached route is stale or unavailable. Show no live route or safety claim. Never promote an offline sample to verified guidance.
-- [ ] Attach the change or decision and supporting test evidence.
+- [ ] [US-008](../03-analysis/refined-user-stories.md#us-008) · TC-M10 — Label the sample. Do not claim a saved route without verified storage and freshness. Provide a way back.
+- [ ] [US-008](../03-analysis/refined-user-stories.md#us-008) · TC-M11 — Both fixture paths open the sample view with a return control. A real estimate cannot launch navigation or push an alert.
+- [ ] [US-008](../03-analysis/refined-user-stories.md#us-008) · TC-M13 — Show sample turn, street and distance only in simulation. Stop clears the cue. No live directions or safety claim.
+- [ ] [US-008](../03-analysis/refined-user-stories.md#us-008) · TC-M14 — Identify the sample explicitly. No verified record means no recommendation. The call control must not dial.
+- [ ] [US-008](../03-analysis/refined-user-stories.md#us-008) · TC-M15 — Stop the cue, display only a clearly marked example checklist and disable dialing. Returning must not resume guidance automatically.
 
-Review — reviewer / decision / date / evidence link: unassigned.
+Record reviewer, decision, date and evidence here before closing the task.

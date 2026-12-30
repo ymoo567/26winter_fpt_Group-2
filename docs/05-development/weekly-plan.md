@@ -15,15 +15,15 @@ Effort is in person-days. From and To indicate planned work dates. Due is the de
 | No. | Task | PIC | Effort | From | To | Due | Status | Notes |
 |---|---|---|---:|---|---|---|---|---|
 | 1 | Finalize and submit plan | PM | 0.5 | Dec 29 | Dec 29 | Before 08:00 Dec 30 | 🟢 Done |  |
-| 2 | Review [F01–F20](../02-requirements/feature-list.md) with the PO | BA | 1 | Dec 29 | Dec 30 | Jan 6 | 🟠 In Review |  |
+| 2 | Review [M01–M15](../02-requirements/feature-list.md) with the PO | BA | 1 | Dec 29 | Dec 30 | Jan 6 | 🟠 In Review |  |
 | 3 | Verify public APIs and data coverage | SE | 1 | Dec 29 | Dec 30 | Jan 6 | 🔵 In Progress |  |
 | 4 | Select stack with SE | Developer | 0.5 | Dec 30 | Dec 30 | Jan 6 | ⚪ Not Started |  |
 | 5 | Sketch dashboard (optional) | Designer | 1 | Dec 30 | Dec 31 | Jan 6 | ⚪ Not Started |  |
 | 6 | Set up development environment | Developer | 0.5 | Dec 31 | Dec 31 | Jan 6 | ⚪ Not Started |  |
 | 7 | Integrate public APIs | SE | 2 | Dec 31 | Jan 4 | Jan 6 | ⚪ Not Started |  |
-| 8 | Build map, forecast table and warning display | Developer | 2 | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started |  |
+| 8 | Build area map, rainfall bars and risk header | Developer | 2 | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started |  |
 | 9 | Prepare test scenarios | Tester | 1 | Dec 31 | Dec 31 | Jan 6 | ⚪ Not Started |  |
-| 10 | Review map legend and warning clarity | Designer | 0.5 | Jan 5 | Jan 5 | Jan 6 | ⚪ Not Started |  |
+| 10 | Review risk labels and simulation clarity | Designer | 0.5 | Jan 5 | Jan 5 | Jan 6 | ⚪ Not Started |  |
 | 11 | Test MVP and report defects | Tester | 1 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started |  |
 | 12 | Deploy MVP on free hosting | SE | 0.5 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started |  |
 | 13 | Lead final review and demo | PM | 0.5 | Jan 6 | Jan 6 | Jan 6 | ⚪ Not Started |  |
@@ -39,9 +39,9 @@ Effort is in person-days. From and To indicate planned work dates. Due is the de
 
 ## Demo checks
 
-- **BA / PM** — Confirm which of the ten proposed core features fit the first draft. Record deferred items.
+- **BA / PM** — Review [M01–M15](../02-requirements/feature-list.md) and [deferred work](../02-requirements/backlog.md). Confirm PO scope.
 - **SE** — Check map and weather access, gauges and historical flood coverage from 2020 where available. Report gaps before choosing an AI horizon.
-- **Developer / Designer** — Show a selected area, seven-day rainfall table, legend, source time and separate estimated and official warning states. Label sample data.
+- **Developer / Designer** — Show M01–M09 with labeled estimates, source time, rainfall bars and a companion table. Isolate M10–M15 as a simulation.
 - **Tester** — Confirm missing risk inputs show Unknown, an offline warning feed shows Unavailable, and neither implies safety.
 
 ## Weekly Milestones

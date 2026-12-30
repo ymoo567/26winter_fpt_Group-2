@@ -1,75 +1,61 @@
-# Refined stories · Design-informed draft
+# Refined user stories
 
-[Initial stories](user-stories.md) · [Mock-up decisions](../04-design/SAP.md) · [Traceability](traceability-matrix.md)
+[Stories](user-stories.md) · [Matrix](traceability-matrix.md) · [Design](../04-design/architecture.md)
 
-Proposed acceptance criteria for team review. Start each case on the named screen with test fixtures only.
+Use labeled fixtures. Each numbered case is a proposed acceptance check, not a test result.
 
 ## US-001
 
-**Language and first visit · P1** — First visit and header menu. [TASK-002](../dev_tasks/task_002.md)
-
-- AC-001A — Switch from Vietnamese to English after selecting an area. Labels and dates change together. The area, risk and data source stay unchanged.
-- AC-001B — The device language is unsupported. Offer the language picker and a documented fallback. No setup step blocks entry.
+**AC-M01 · Language selection** — Select each of VI, EN, KO and ZH, then switch from the overview. Keep the area and risk unchanged. For an unsupported locale show the picker. Confirm translations with speakers.
 
 ## US-002
 
-**Area selection · P0** — First visit → area list → home. [TASK-003](../dev_tasks/task_003.md)
+**AC-M02 · Choose a home area** — Select manually, then try the simulated location option and deny access. Manual selection remains available. Label simulated locations. Verify returning-user behavior only when preferences are actually stored.
 
-- AC-002A — Choose Hải Châu manually and then change the area from the map. Both controls update the same area ID, heading and detail panel. Keyboard selection works.
-- AC-002B — Skip setup or decline location access. Offer manual choice. Label any default area as a demo selection. Never claim it is the user’s location.
+**AC-M03 · Skip setup** — Skip without granting access, then open the area list. Label any default as a demo area. Do not request coordinates or imply it is home.
+
+**AC-M07 · Area map and list** — Select two areas quickly, including Tam Ky, then deliver the older response last. Retain the last selection. Update the heading, map and panels together. Mark missing risk with a question mark and text.
 
 ## US-003
 
-**Local data · P0** — Area detail and source footer. [TASK-004](../dev_tasks/task_004.md)
-
-- AC-003A — Load two areas with different update times and one city-wide observation. Each value has a source, time, unit and coverage. A city reading keeps its city label. Measured and estimated rainfall are distinct.
-- AC-003B — A late response for the previous area arrives after a new selection. Discard the previous response. Missing fields show Unavailable rather than a fabricated value.
+M04, M06, M07 · Use separate providers and request IDs. Reject old responses and preserve valid independent series when one source times out. Verify city-level labels and local timestamps.
 
 ## US-004
 
-**Risk overview · P0** — Home → status header and three daily cards. [TASK-005](../dev_tasks/task_005.md)
+**AC-M04 · Current risk** — Exercise Low, Medium, High and missing risk in the same area. Use text and distinct symbols, show source time and mark estimates unofficial. Missing data gives Unknown, never Low.
 
-- AC-004A — Load a Medium fixture with daily values Medium, High, Medium. Show the current estimate and three individually dated sample cards with words, icons and colors. Label the outlook as simulated.
-- AC-004B — Risk inputs are missing for Tam Ky. Show Unknown and suppress any unsupported forecast. Never infer Low or a route from missing inputs.
+**AC-M05 · Three-day risk outlook** — Load three local dates spanning a month boundary, with one missing level. Show today and the next two days. Mark only the missing date Unknown. Label the horizon as illustrative.
 
 ## US-005
 
-**Rainfall · P0** — Home → seven rainfall bars. [TASK-006](../dev_tasks/task_006.md)
-
-- AC-005A — Open a forecast containing seven local dates and a verified zero. Show seven ordered dates in Da Nang time with millimeters and an accessible table. Preserve zero as 0 mm.
-- AC-005B — One rainfall date is missing while risk is unavailable. Mark that date Unavailable. Keep independently sourced rainfall visible. Never derive rainfall from a risk label.
+**AC-M06 · Seven-day rainfall chart** — Load seven local dates including zero and one missing rainfall value. Display mm bars with matching accessible values. Preserve zero, label gaps and keep rain independent of risk.
 
 ## US-006
 
-**Warnings · P0** — Medium and High header → warning details. [TASK-007](../dev_tasks/task_007.md)
+**AC-M08 · Warning header** — Change Low to Medium with an unavailable official feed. Show the yellow Get ready header with text. Identify the estimate separately and mark official status unavailable.
 
-- AC-006A — Display a High simulation alongside a valid empty authority response. Label the estimate Simulation. Show No active warnings only for a current successful query covering the area. Do not issue an evacuation instruction.
-- AC-006B — The issuer feed is stale or offline. Display Official status unavailable. A valid official warning remains visible even if model risk is Unknown.
+**AC-M09 · One priority action** — Enter Medium, then remove the approved message. Show one labeled sample action during the demo. With no approved content, show availability information and no invented instruction.
 
 ## US-007
 
-**Hazard layers · P1** — Map → layer legend. [TASK-008](../dev_tasks/task_008.md)
-
-- AC-007A — Compare a historical hazard polygon with a dated observation. Source, time and type are readable for each. Hatching alone never indicates a currently closed road.
-- AC-007B — No verified extent, elevation or landslide source exists. Hide unsupported overlays or label them as samples. Record the coverage gap.
+Deferred · [Hazard layers](../02-requirements/backlog.md). Sample route shading is not a verified overlay.
 
 ## US-008
 
-**Shelter preview · Review only** — Medium preview → High scenario → stop / already flooded / back. [TASK-009](../dev_tasks/task_009.md)
+**AC-M10 · Route preview and offline access** — Open Medium preview and simulate disconnection without a valid cache. Label the sample. Do not claim a saved route without verified storage and freshness. Provide a way back.
 
-- AC-008A — Enter the preview explicitly and test back, stop and the flooded-road branch. All sample screens retain a simulation label. The user can leave the preview. A simulated high state cannot initiate real navigation or a call.
-- AC-008B — The cached route is stale or unavailable. Show no live route or safety claim. Never promote an offline sample to verified guidance.
+**AC-M11 · Automatic switch to the route** — Choose the High demo scenario and separately simulate tapping a notification. Both fixture paths open the sample view with a return control. A real estimate cannot launch navigation or push an alert.
+
+**AC-M13 · Flood-aware walking directions** — Inspect hatching, dashed line and X, then start and stop the simulated steps. Show sample turn, street and distance only in simulation. Stop clears the cue. No live directions or safety claim.
+
+**AC-M14 · One nearby shelter** — Inspect the sample distance and time, then remove the shelter record. Identify the sample explicitly. No verified record means no recommendation. The call control must not dial.
+
+**AC-M15 · “It’s flooded outside” mode** — Choose the flooded-outside branch while directions are active and return to preview. Stop the cue, display only a clearly marked example checklist and disable dialing. Returning must not resume guidance automatically.
 
 ## US-009
 
-**Prediction feasibility · P1** — Risk details → model evidence. [TASK-010](../dev_tasks/task_010.md)
-
-- AC-009A — Review a proposed forecast against dated observations. Document target, horizon, input availability at issue time, chronological split, baseline and evaluation measures.
-- AC-009B — No reliable event labels or aligned observations exist. Record a no-go decision for live estimates. Retain a labeled demonstration only.
+**AC-M12 · Estimated flooding time** — Load a sample onset time, then remove the timing evidence. Mark example time as simulated. Hide unsupported times and never derive an evacuation deadline.
 
 ## US-010
 
-**Demo review · P0** — First visit → area → dashboard → failure recovery. [TASK-011](../dev_tasks/task_011.md)
-
-- AC-010A — Select an area on a phone-sized display, read the rain table and inspect warning status. All core steps work in the reviewed language. Record build, fixture IDs, results and screenshot evidence.
-- AC-010B — Reload with all external feeds unavailable. Explicit gaps remain visible. Simulation is labeled throughout. No sample is promoted to a live result.
+M01–M15 · Test on a narrow phone and desktop, including keyboard selection and VI/EN labels. Repeat with disconnected feeds, retaining unavailable states and simulated labels. Record defects and review decisions.

@@ -1,11 +1,15 @@
-# TASK-001 · Set up the demo
+# TASK-001 · Set up demo
 
-**Developer · P0 · Awaiting review** · [Plan](../05-development/dev_plan.md)
+**Developer · Core · Awaiting review**
 
-Confirm the stack and free hosting constraints with SE. Document install, run and test commands. Isolate demo fixtures from live adapters and keep credentials outside the browser.
+[Development plan](../05-development/dev_plan.md) · [Matrix](../03-analysis/traceability-matrix.md) · [Test plan](../07-verification/test-plan.md)
 
-- [ ] A clean checkout opens a labeled sample with no provider credentials.
-- [ ] Another contributor reproduces the start command and records the build.
-- [ ] Verify no live location, calls or notifications on startup.
+**Prerequisites** — Stack decision
 
-Review — reviewer / decision / date / evidence link: unassigned.
+Set up a reproducible local build without credentials. Isolate sample data and document how to start, reset and test it.
+
+## Review checks
+
+- [ ] Another contributor starts the sample from a clean checkout without keys or live side effects.
+
+Record reviewer, decision, date and evidence here before closing the task.

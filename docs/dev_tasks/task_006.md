@@ -1,17 +1,15 @@
 # TASK-006 · Build the seven-day rainfall display
 
-**Developer · P0 · Awaiting review**
+**Developer · Core · Awaiting review**
 
-[Plan](../05-development/dev_plan.md) · [US-005](../03-analysis/refined-user-stories.md#us-005) · [D03 D05](../04-design/architecture.md) · [TC-005](../07-verification/test-plan.md)
+[Development plan](../05-development/dev_plan.md) · [Matrix](../03-analysis/traceability-matrix.md) · [Test plan](../07-verification/test-plan.md)
 
-**Inputs** — FR-005 · F05 F10 · Prerequisite tasks 003, 004.
+**Prerequisites** — 003, 004
 
-Bind bars and a table to one dated series. Test gaps, zero rainfall, date rollover and provider failure.
+Render daily bars and a companion table from one series. Preserve zero and missing values separately.
 
-## Verification
+## Review checks
 
-- [ ] Open a forecast containing seven local dates and a verified zero. Show seven ordered dates in Da Nang time with millimeters and an accessible table. Preserve zero as 0 mm.
-- [ ] One rainfall date is missing while risk is unavailable. Mark that date Unavailable. Keep independently sourced rainfall visible. Never derive rainfall from a risk label.
-- [ ] Attach the change or decision and supporting test evidence.
+- [ ] [US-005](../03-analysis/refined-user-stories.md#us-005) · TC-M06 — Display mm bars with matching accessible values. Preserve zero, label gaps and keep rain independent of risk.
 
-Review — reviewer / decision / date / evidence link: unassigned.
+Record reviewer, decision, date and evidence here before closing the task.

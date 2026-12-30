@@ -1,17 +1,17 @@
 # TASK-004 · Normalize area data and provenance
 
-**SE · P0 · Awaiting review**
+**SE · Core · Awaiting review**
 
-[Plan](../05-development/dev_plan.md) · [US-003](../03-analysis/refined-user-stories.md#us-003) · [D03 D04 D05](../04-design/architecture.md) · [TC-003](../07-verification/test-plan.md)
+[Development plan](../05-development/dev_plan.md) · [Matrix](../03-analysis/traceability-matrix.md) · [Test plan](../07-verification/test-plan.md)
 
-**Inputs** — FR-003 · F06 F08 F10 · Prerequisite tasks 001.
+**Prerequisites** — 001
 
-Define the snapshot contract in SAP. Build labeled fixtures plus adapters only for approved sources. Test request order, coverage and missing timestamps.
+Attach a request ID, source time and coverage to each independent series. Reject responses for superseded areas. No current-rainfall panel is required.
 
-## Verification
+## Review checks
 
-- [ ] Load two areas with different update times and one city-wide observation. Each value has a source, time, unit and coverage. A city reading keeps its city label. Measured and estimated rainfall are distinct.
-- [ ] A late response for the previous area arrives after a new selection. Discard the previous response. Missing fields show Unavailable rather than a fabricated value.
-- [ ] Attach the change or decision and supporting test evidence.
+- [ ] [US-004](../03-analysis/refined-user-stories.md#us-004) · TC-M04 — Use text and distinct symbols, show source time and mark estimates unofficial. Missing data gives Unknown, never Low.
+- [ ] [US-005](../03-analysis/refined-user-stories.md#us-005) · TC-M06 — Display mm bars with matching accessible values. Preserve zero, label gaps and keep rain independent of risk.
+- [ ] [US-002](../03-analysis/refined-user-stories.md#us-002) · TC-M07 — Retain the last selection. Update the heading, map and panels together. Mark missing risk with a question mark and text.
 
-Review — reviewer / decision / date / evidence link: unassigned.
+Record reviewer, decision, date and evidence here before closing the task.

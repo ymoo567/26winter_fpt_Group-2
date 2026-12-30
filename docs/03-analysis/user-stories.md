@@ -1,16 +1,27 @@
-# User stories · Before design
+# User stories · Mobile demo
 
-Local Vietnamese residents and foreign residents in Da Nang are the primary audiences (SRC-006). These stories describe proposed outcomes, not completed features.
+[Screen order](../02-requirements/feature-list.md) · [Refined criteria](refined-user-stories.md)
 
-| Story | User need | Feature or input |
+Local Vietnamese and foreign residents are the audiences. Reviewer stories cover simulations only. Existing story IDs group related needs. US-003 covers data integrity, US-007 is deferred and US-010 covers the end-to-end review.
+
+| Item | Story | User need |
 |---|---|---|
-| [US-001](refined-user-stories.md#us-001) | As a foreign resident, I want language names I can recognize so I can recover from a wrong choice. | Language proposal |
-| [US-002](refined-user-stories.md#us-002) | As a resident, I want to choose my neighborhood without sharing GPS so I can check conditions privately. | F01 F07 F16 |
-| [US-003](refined-user-stories.md#us-003) | As a local resident, I want to see where readings came from so I can tell if they cover my area. | F06 F08 F10 |
-| [US-004](refined-user-stories.md#us-004) | As a resident, I want to distinguish current estimates from future risk so I can understand changes over time. | F03 F04 F12 |
-| [US-005](refined-user-stories.md#us-005) | As a local resident, I want daily rainfall totals so I can compare the coming week. | F05 F10 |
-| [US-006](refined-user-stories.md#us-006) | As a foreign resident, I want to know who issued an alert so I can recognize an official message. | F09 F10 |
-| [US-007](refined-user-stories.md#us-007) | As a local resident, I want to distinguish historically vulnerable places from observed flooding so I can interpret the map. | F02 F15 F19 |
-| [US-008](refined-user-stories.md#us-008) | As a resident, I want to recognize when shelter information is illustrative so I do not rely on a demo route. | F17 F20 |
-| [US-009](refined-user-stories.md#us-009) | As a resident, I want the validity period of an estimate so I can tell what it predicts. | F03 F14 |
-| [US-010](refined-user-stories.md#us-010) | As a resident, I want the page to remain understandable when data is missing so I can see what remains reliable. | F01 F04 F05 F08 F09 F10 |
+| M01 | [US-001](refined-user-stories.md#us-001) | As a foreign resident, I want to recognize and change my language so I can understand risk labels. |
+| M02 | [US-002](refined-user-stories.md#us-002) | As a resident, I want to set my area without requiring GPS. |
+| M03 | [US-002](refined-user-stories.md#us-002) | As a resident in a hurry, I want to skip setup and choose later. |
+| M04 | [US-004](refined-user-stories.md#us-004) | As a resident, I want to recognize the current estimate without relying on color. |
+| M05 | [US-004](refined-user-stories.md#us-004) | As a resident, I want to compare the next three days separately from current risk. |
+| M06 | [US-005](refined-user-stories.md#us-005) | As a resident, I want to compare seven days of rain before planning my week. |
+| M07 | [US-002](refined-user-stories.md#us-002) | As a resident, I want the list and map to reflect the same neighborhood. |
+| M08 | [US-006](refined-user-stories.md#us-006) | As a resident, I want to recognize when the outlook changes and who issued the message. |
+| M09 | [US-006](refined-user-stories.md#us-006) | As a resident, I want one clear priority message when risk rises. |
+| M10 | [US-008](refined-user-stories.md#us-008) | As a resident, I want to know whether a route preview is actually available offline. |
+| M11 | [US-008](refined-user-stories.md#us-008) | As a reviewer, I want to inspect the high-risk transition without sending alerts. |
+| M12 | [US-009](refined-user-stories.md#us-009) | As a resident, I want to know whether a displayed onset time is only an example. |
+| M13 | [US-008](refined-user-stories.md#us-008) | As a reviewer, I want to distinguish the sample path from the illustrated flooded road. |
+| M14 | [US-008](refined-user-stories.md#us-008) | As a reviewer, I want to see how a single shelter card handles unverified information. |
+| M15 | [US-008](refined-user-stories.md#us-008) | As a reviewer, I want to exit simulated directions when the street is already flooded. |
+
+- [US-003](refined-user-stories.md#us-003) — As a resident I want the source time and area to match my selection.
+- [US-007](refined-user-stories.md#us-007) — Deferred independent map layer comparison.
+- [US-010](refined-user-stories.md#us-010) — As a reviewer I want to verify the flow when a data source fails.

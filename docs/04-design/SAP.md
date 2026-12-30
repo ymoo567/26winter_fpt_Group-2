@@ -1,3 +1,5 @@
+> Optional prototype notes. Use the [current matrix](../03-analysis/traceability-matrix.md) for scope. Device location, persistent storage and route previews are simulated.
+
 # Design assumptions and decisions · SAP working draft
 
 SAP is the course label. Its expansion and required template still need confirmation. [4+1 diagrams](architecture.md) · [Software requirements](../02-requirements/SRS.md)

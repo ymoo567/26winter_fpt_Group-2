@@ -25,14 +25,14 @@ The PM submits the [weekly plan](../05-development/weekly-plan.md) **before 08:0
 
 List zoom controls, a legend and distinct risk levels separately. The PO illustrated three levels and a banner for a possible event within six hours. The forecast horizon and thresholds remain open. Separate landslide susceptibility from flood risk. See the [meeting summary](../02-requirements/interviews/SRC-001.md).
 
-## Additional map requirements
+## Deferred map requests
 
 - Show terrain elevation on the map so users can identify low-lying areas in Da Nang.
 - Highlight areas at high risk of landslides and distinguish them from flood-risk areas.
 
-## Team proposal · SRC-004
+## Current baseline · SRC-005
 
-Review the [20 prioritized features and seven benchmarks](../02-requirements/feature-list.md). The proposed core includes search, area details, current rainfall, estimates, the legend and source freshness. Use manual selection by default. Device location is optional and requires permission. Hourly charts and bilingual labels remain unranked ideas.
+Follow [M01–M15](../02-requirements/feature-list.md) from first launch to the simulated high-risk flow. The header carries the warning and rainfall uses bars. Confirm a companion table for the PO. See the [backlog](../02-requirements/backlog.md) for deferred work.
 
 ## Questions for the team and PO
 

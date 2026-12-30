@@ -1,20 +1,25 @@
-# Requirements traceability
+# Screen-to-test traceability
 
-[BRD](../02-requirements/BRD.md) · [SRS](../02-requirements/SRS.md) · [Stories](user-stories.md) · [Diagrams](../04-design/architecture.md) · [Tests](../07-verification/test-plan.md)
+[Business needs](../02-requirements/BRD.md) · [Stories](user-stories.md) · [Diagrams](../04-design/architecture.md) · [Test plan](../07-verification/test-plan.md)
 
-| Story | Baseline | Feature | SRS | Views | Task | Test |
-|---|---|---|---|---|---|---|
-| [US-001](refined-user-stories.md#us-001) | Proposed · SRC-006 | Language proposal | FR-001 | D02 D05 | [002](../dev_tasks/task_002.md) | TC-001 |
-| [US-002](refined-user-stories.md#us-002) | BR-006, BR-010 | F01 F07 F16 | FR-002 | D01 D02 D03 | [003](../dev_tasks/task_003.md) | TC-002 |
-| [US-003](refined-user-stories.md#us-003) | BR-009, BR-011, BR-013 | F06 F08 F10 | FR-003 | D03 D04 D05 | [004](../dev_tasks/task_004.md) | TC-003 |
-| [US-004](refined-user-stories.md#us-004) | BR-007, BR-008 | F03 F04 F12 | FR-004 | D02 D03 D04 | [005](../dev_tasks/task_005.md) | TC-004 |
-| [US-005](refined-user-stories.md#us-005) | BR-001, BR-013 | F05 F10 | FR-005 | D03 D05 | [006](../dev_tasks/task_006.md) | TC-005 |
-| [US-006](refined-user-stories.md#us-006) | BR-005, BR-012 | F09 F10 | FR-006 | D02 D04 | [007](../dev_tasks/task_007.md) | TC-006 |
-| [US-007](refined-user-stories.md#us-007) | BR-002, BR-003, BR-004 | F02 F15 F19 | FR-007 | D01 D03 | [008](../dev_tasks/task_008.md) | TC-007 |
-| [US-008](refined-user-stories.md#us-008) | Review only · SRC-005 | F17 F20 | FR-008 | D01 D02 | [009](../dev_tasks/task_009.md) | TC-008 |
-| [US-009](refined-user-stories.md#us-009) | BR-007 | F03 F14 | FR-009 | D03 D04 | [010](../dev_tasks/task_010.md) | TC-009 |
-| [US-010](refined-user-stories.md#us-010) | BR-005, BR-011 | F01 F04 F05 F08 F09 F10 | FR-010 | D02 D04 D06 | [011](../dev_tasks/task_011.md) | TC-010 |
+M numbers are screen items. US and TASK numbers retain their original meanings. Each row links to a primary check. D02 includes the activity flow.
 
-## Coverage limits
+| Item | Primary BR | Story and criteria | Diagram | Task | Test |
+|---|---|---|---|---|---|
+| M01 · Language selection | BR-014 | [US-001](refined-user-stories.md#us-001) | D02 D05 | [002](../dev_tasks/task_002.md) | TC-M01 |
+| M02 · Choose a home area | BR-014 | [US-002](refined-user-stories.md#us-002) | D02 D05 | [003](../dev_tasks/task_003.md) | TC-M02 |
+| M03 · Skip setup | BR-014 | [US-002](refined-user-stories.md#us-002) | D02 | [003](../dev_tasks/task_003.md) | TC-M03 |
+| M04 · Current risk | BR-008 | [US-004](refined-user-stories.md#us-004) | D03 D04 | [005](../dev_tasks/task_005.md) | TC-M04 |
+| M05 · Three-day risk outlook | BR-007 | [US-004](refined-user-stories.md#us-004) | D03 D04 | [005](../dev_tasks/task_005.md) | TC-M05 |
+| M06 · Seven-day rainfall chart | BR-001 | [US-005](refined-user-stories.md#us-005) | D03 D05 | [006](../dev_tasks/task_006.md) | TC-M06 |
+| M07 · Area map and list | BR-006 | [US-002](refined-user-stories.md#us-002) | D02 D04 | [003](../dev_tasks/task_003.md) | TC-M07 |
+| M08 · Warning header | BR-012 | [US-006](refined-user-stories.md#us-006) | D02 D04 | [007](../dev_tasks/task_007.md) | TC-M08 |
+| M09 · One priority action | BR-015 | [US-006](refined-user-stories.md#us-006) | D02 D05 | [007](../dev_tasks/task_007.md) | TC-M09 |
+| M10 · Route preview and offline access | BR-016 | [US-008](refined-user-stories.md#us-008) | D02 D05 | [009](../dev_tasks/task_009.md) | TC-M10 |
+| M11 · Automatic switch to the route | BR-016 | [US-008](refined-user-stories.md#us-008) | D02 D05 | [009](../dev_tasks/task_009.md) | TC-M11 |
+| M12 · Estimated flooding time | BR-007 | [US-009](refined-user-stories.md#us-009) | D03 D04 | [010](../dev_tasks/task_010.md) | TC-M12 |
+| M13 · Flood-aware walking directions | BR-016 | [US-008](refined-user-stories.md#us-008) | D02 D05 | [009](../dev_tasks/task_009.md) | TC-M13 |
+| M14 · One nearby shelter | BR-016 | [US-008](refined-user-stories.md#us-008) | D01 D02 | [009](../dev_tasks/task_009.md) | TC-M14 |
+| M15 · “It’s flooded outside” mode | BR-016 | [US-008](refined-user-stories.md#us-008) | D02 D05 | [009](../dev_tasks/task_009.md) | TC-M15 |
 
-Links indicate design relevance. They do not assert full implementation. F06 requires a separate current observation. F07 free-text search and F16 device access are not provided by a manual picker. F20 push delivery and favorites remain deferred. F17 has no verified shelter directory in the prototype. F11, F13 and F18 remain backlog items. No priority in the feature list is changed here.
+[US-003](refined-user-stories.md#us-003) and [US-010](refined-user-stories.md#us-010) add data and end-to-end checks. TASK-001 prepares fixtures. TASK-004 covers US-003 (BR-011, BR-013) for M04, M06 and M07. TASK-007 also covers BR-005 for official status. TASK-011 runs US-010 across all stages. TASK-008 / US-007 is [deferred](../02-requirements/backlog.md).

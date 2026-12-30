@@ -1,6 +1,6 @@
 # Architecture review · 4+1
 
-[Design inputs](SAP.md) · [Story mapping](../03-analysis/traceability-matrix.md) · [Development plan](../05-development/dev_plan.md)
+[Mobile scope](../02-requirements/feature-list.md) · [Story mapping](../03-analysis/traceability-matrix.md) · [Development plan](../05-development/dev_plan.md)
 
 The diagrams describe a proposed implementation. The HTML prototype uses local fixtures. External integrations, hosting and models remain unverified. D01 adds context to the four views and their shared scenarios.
 
@@ -17,7 +17,7 @@ flowchart TB
 
 ## D02 · Scenarios (+1)
 
-Use case overview in Mermaid flowchart notation. Both resident groups can perform every action. The demonstration controls belong to the reviewer.
+Use case overview in Mermaid flowchart notation. Both resident groups share the main flow. The demonstration controls belong to the reviewer.
 
 ```mermaid
 flowchart LR
@@ -32,26 +32,28 @@ flowchart LR
 
 ```mermaid
 flowchart TD
-  A["Choose language"] --> B{"Area selection"}
-  B -->|Manual| C["Select on map or list"]
-  B -->|Skip| D["Show labeled demo area"]
-  B -->|Location requested| E{"Permitted and supported?"}
-  E -->|No| C
-  E -->|Yes| F["Confirm matched area"]
-  C --> G["Read area snapshot"]
-  F --> G
-  D --> G
-  G --> H{"Estimate valid?"}
-  H -->|No| I["Unknown"]
-  H -->|Yes| J["Show level and horizon"]
-  I --> K["Show rainfall and independent official status"]
-  J --> K
-  K --> L{"Explicit demo preview?"}
-  L -->|No| M["Stay on overview"]
-  L -->|Yes| N["Sample route only"]
-  N -->|Stop or back| M
-  N -->|Already flooded| O["End preview and show source status"]
+  A["M01 Language"] --> B{"M02 Area choice"}
+  B -->|List or simulated location| C["M07 Confirm area"]
+  B -->|Skip| D["M03 Labeled default"]
+  D --> C
+  C --> E["M04 Estimate or Unknown"]
+  E --> F["M05 Three daily levels"]
+  F --> G["M06 Seven rainfall bars"]
+  G -->|Switch area| C
+  G --> H{"Demo scenario"}
+  H -->|Medium| I["M08 Header and M09 one action"]
+  I -->|Preview| J["M10 Sample route and offline state"]
+  H -->|High fixture only| K["M11 Open sample view"]
+  H -->|Low or Unknown| P["Remain on overview"]
+  K --> L["M12 Illustrative time"]
+  L --> J
+  J --> M["M13 Sample directions and M14 shelter"]
+  M -->|Stop or back| G
+  M -->|Already flooded| N["M15 Stop cues and show sample checklist"]
+  N -->|Return| J
 ```
+
+Only explicit demo controls can initiate this scenario. Issuer status is independent of M04 and M08. The preview never triggers calls, GPS requests or actual directions.
 
 ## D03 · Logical view and code detail
 
@@ -123,12 +125,12 @@ Each adapter has a finite deadline. A timeout affects only its own data. In samp
 
 ```mermaid
 flowchart TB
-  UI["Dashboard"] --> A["Language and area state"]
-  UI --> V["Rain, risk and notice panels"]
+  UI["Dashboard"] --> A["M01–M03 language and area state"]
+  UI --> V["M04–M09 overview and warning header"]
   V --> S["Snapshot service"]
   S --> P["Source adapters"]
   S --> F["Scenario fixtures"]
-  D["Preview controls"] --> F
+  D["M10–M15 isolated preview"] --> F
   P --> C["Coverage and freshness checks"]
 ```
 

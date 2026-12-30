@@ -1,3 +1,5 @@
+> Historical reference only. The [BRD](BRD.md), [15-item scope](feature-list.md) and [acceptance criteria](../03-analysis/refined-user-stories.md) govern current work. Legacy priorities below do not set release scope.
+
 # Software requirements · Review draft
 
 [BRD](BRD.md) · [Features](feature-list.md) · [User stories](../03-analysis/user-stories.md)

@@ -2,7 +2,9 @@
 
 ## 1. Document control
 
-v0.5 · 30 Dec 2026 · Draft for review · BA maintains the document · Mike coordinates review with Gem.
+v0.6 · 30 Dec 2026 · Draft for review · BA maintains the document · Mike coordinates review with Gem.
+
+**v0.6** — [M01–M15](feature-list.md) govern demo scope. See [item-level coverage](../03-analysis/traceability-matrix.md). Original IDs remain stable.
 
 **v0.5** — Updated resident profiles from SRC-006. See [software requirements](SRS.md) and [traceability](../03-analysis/traceability-matrix.md). No new operational warning or routing authority is assumed.
 
@@ -24,7 +26,7 @@ A foreign resident looking at a flood-prone street needs to know whether the map
 
 **Current workflow (hypothesis)** — A person checks a weather forecast, looks up the area separately and searches for a warning. The sources may cover different places or times. Validate this with users before claiming a time saving.
 
-**Proposed workflow** — Choose an area on the Da Nang map → read seven local forecast dates → inspect available hazard layers → check the applicable warning and its source. If the feed fails, show the gap and direct users to the issuing authority when a verified link exists.
+**Proposed workflow** — Choose a language and area or skip setup. Compare current risk, three daily levels and seven rain bars. Change areas or review the rising-risk header. Use explicit demo controls for the simulated shelter and flooded-outside branches.
 
 ## 4. Objectives and measures
 
@@ -36,17 +38,13 @@ Proposed demo targets, pending PO review.
 | BO-002 | Prevent misleading warning states | MET-002 — Correctly distinguish active, no active warning and unavailable in 3 of 3 test scenarios. |
 | BO-003 | Support a first review | MET-003 — Demonstrate one area from selection through warning status by 6 Jan. |
 
-**User outcome (proposed)** — BO-004 / MET-004: at least 4 of 5 pilot participants should correctly distinguish historical susceptibility from an active warning without coaching. The tester records anonymous counts during a two-scenario walkthrough. No results are available yet. Financial ROI is outside this prototype evaluation. Value is assessed through comprehension and demo readiness.
+**User outcome (proposed)** — BO-004 / MET-004: at least 4 of 5 pilot participants should correctly distinguish a simulated estimate from an official warning without coaching. The tester records anonymous counts during a two-scenario walkthrough. No results are available yet. Financial ROI is outside this prototype evaluation. Value is assessed through comprehension and demo readiness.
 
 ## 5. Scope
 
-The PO requested the map, forecast, flood information and warnings. Terrain and landslides are additional requirements awaiting release scheduling. Public alert delivery and automated evacuation advice are outside the proposed demo. ML/DL evaluation remains a month-long goal.
+Review M01–M07, then M08–M09. M10–M15 are isolated simulations. The mock-up illustrates four languages, a three-day outlook and seven rainfall bars. Confirm the PO's table preference with an equivalent text table. Neither time window validates a model.
 
-**PO review package (6 Jan)** — Feature list, selected stack, public data sources and a working first draft. A simple mock-up is optional. BRD and PRD support internal planning. No separate SRS is expected this week.
-
-**First draft** — Demonstrate BR-006 and BR-001 together. Include BR-002 and BR-005 with verified coverage or clearly labeled simulations. Record which cases use samples. A simulation verifies presentation only. BR-003 and BR-004 remain in project scope even if deferred from the demo.
-
-**One-month proposal** — F01–F10 are the proposed core. F11–F17 are recommended and F18–F20 optional. Device location and saved alerts require a separate privacy review. The Jan 6 walkthrough does not require a validated model. Terrain and landslide layers remain separate requests.
+[Backlog](backlog.md) controls release applicability. BR-002 to BR-004, BR-009 and BR-010 are deferred. BR-005, BR-007, BR-012 and BR-013 use simulated checks until sources are approved. No live navigation, evacuation orders or emergency calls.
 
 **Operating boundary** — Cover only areas within Da Nang supported by the source. A city forecast must retain its city label when viewing a neighborhood. No street-level guarantee, individual safety determination or round-the-clock emergency service is offered.
 
@@ -87,6 +85,14 @@ Internal roles: PM coordinates scope, BA maintains evidence, designer checks lab
 | BR-012 | Users shall be able to distinguish elevated estimated risk from an official warning. | AC-012 — Test high estimated risk with no active official warning and with an unavailable official feed. Keep both statuses visible. |
 | BR-013 | Users shall be able to check data provenance and freshness. | AC-013 — Inspect provider and update time for each layer. Test missing and stale data. |
 
+### Mobile additions · SRC-005 and SRC-006
+
+| ID | Requirement | Acceptance check |
+|---|---|---|
+| BR-014 | Residents shall be able to complete localized setup without sharing location. | M01–M03 · Switch language, select manually and skip. |
+| BR-015 | Residents shall be able to identify the priority message for a changed estimate. | M08–M09 · One action appears with a labeled sample status. |
+| BR-016 | Reviewers shall be able to explore the simulated route without initiating a real-world action. | M10–M15 · Test preview, high scenario, back, stop and flooded-outside states. |
+
 ## 8. Business rules
 
 - BRU-001 — Distinguish historical susceptibility, official warnings and model estimates. Rainfall alone cannot establish a flood warning.
@@ -123,6 +129,8 @@ Before publishing a layer, record publisher, dataset version, geographic scope, 
 
 | Requirements | Objective | Need | Source |
 |---|---|---|---|
+| BR-014, BR-015 | BO-001, BO-002 | SN-001, SN-002 | SRC-005, SRC-006 |
+| BR-016 | BO-003 | SN-003 | SRC-005 |
 | BR-007, BR-009, BR-010, BR-011 | BO-001 | SN-001, SN-002 | SRC-004 |
 | BR-008, BR-012, BR-013 | BO-002 | SN-001, SN-002 | SRC-004 |
 | BR-001, BR-002, BR-006 | BO-001 | SN-001, SN-002 | SRC-001 |
@@ -146,7 +154,7 @@ Before publishing a layer, record publisher, dataset version, geographic scope, 
 | BR-012 | Identify who issued an alert | Test independent estimate and authority states. |
 | BR-013 | Judge data freshness | Verify timestamps and expiry rules. |
 
-BO-004 links BR-002 and BR-005 to SN-001 and SN-002 (SRC-001, SRC-002). The pilot target is a team proposal.
+BO-004 links BR-012 and BR-005 to SN-001 and SN-002 (SRC-001, SRC-002). The pilot target is a team proposal.
 
 ## 12. Open decisions
 
@@ -161,7 +169,7 @@ Suggested owners and review dates, not confirmed assignments.
 | OQ-005 | Confirm sponsor, publisher contacts and pilot participants. | PM | 31 Dec 2026 |
 | OQ-006 | Which local publication, attribution and privacy conditions apply? | BA + PM | 4 Jan 2027 |
 | OQ-007 | Approve targets, access rules and fallback procedure after rehearsal? | PO + Tester | 5 Jan 2027 |
-| OQ-008 | Which F01–F10 items can be demonstrated by Jan 6 and which require later validation? | BA + PO | 31 Dec 2026 |
+| OQ-008 | Which M01–M15 flows should be shown on Jan 6? Confirm chart/table and simulation limits. | BA + PO | 31 Dec 2026 |
 
 ## 13. Glossary and references
 

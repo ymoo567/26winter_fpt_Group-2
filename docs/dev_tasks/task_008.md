@@ -1,17 +1,15 @@
-# TASK-008 · Review hazard data and layer separation
+# TASK-008 · Deferred hazard layer research
 
-**SE · P1 · Awaiting review**
+**SE · Deferred · Backlog**
 
-[Plan](../05-development/dev_plan.md) · [US-007](../03-analysis/refined-user-stories.md#us-007) · [D01 D03](../04-design/architecture.md) · [TC-007](../07-verification/test-plan.md)
+[Development plan](../05-development/dev_plan.md) · [Matrix](../03-analysis/traceability-matrix.md) · [Test plan](../07-verification/test-plan.md)
 
-**Inputs** — FR-007 · F02 F15 F19 · Prerequisite tasks 004.
+**Prerequisites** — —
 
-Check licensing, geographic bounds, datum and update time. Document which of the flood, elevation and landslide layers can be shown.
+Retain source research only. Do not implement the old layer selector or historical flood overlay in this walkthrough.
 
-## Verification
+## Review checks
 
-- [ ] Compare a historical hazard polygon with a dated observation. Source, time and type are readable for each. Hatching alone never indicates a currently closed road.
-- [ ] No verified extent, elevation or landslide source exists. Hide unsupported overlays or label them as samples. Record the coverage gap.
-- [ ] Attach the change or decision and supporting test evidence.
+- [ ] Review [reopening conditions](../02-requirements/backlog.md) before scheduling.
 
-Review — reviewer / decision / date / evidence link: unassigned.
+Record reviewer, decision, date and evidence here before closing the task.

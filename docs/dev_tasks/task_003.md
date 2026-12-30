@@ -1,17 +1,17 @@
 # TASK-003 · Build area selection
 
-**Developer · P0 · Awaiting review**
+**Developer · Core · Awaiting review**
 
-[Plan](../05-development/dev_plan.md) · [US-002](../03-analysis/refined-user-stories.md#us-002) · [D01 D02 D03](../04-design/architecture.md) · [TC-002](../07-verification/test-plan.md)
+[Development plan](../05-development/dev_plan.md) · [Matrix](../03-analysis/traceability-matrix.md) · [Test plan](../07-verification/test-plan.md)
 
-**Inputs** — FR-002 · F01 F07 F16 · Prerequisite tasks 001.
+**Prerequisites** — 001
 
-Define stable area IDs and list/map bindings. Include skip and keyboard paths. Leave real geolocation and free-text search for separate review.
+Bind list and map to the same area ID. Use a clearly simulated location choice. Provide skip and keyboard paths.
 
-## Verification
+## Review checks
 
-- [ ] Choose Hải Châu manually and then change the area from the map. Both controls update the same area ID, heading and detail panel. Keyboard selection works.
-- [ ] Skip setup or decline location access. Offer manual choice. Label any default area as a demo selection. Never claim it is the user’s location.
-- [ ] Attach the change or decision and supporting test evidence.
+- [ ] [US-002](../03-analysis/refined-user-stories.md#us-002) · TC-M02 — Manual selection remains available. Label simulated locations. Verify returning-user behavior only when preferences are actually stored.
+- [ ] [US-002](../03-analysis/refined-user-stories.md#us-002) · TC-M03 — Label any default as a demo area. Do not request coordinates or imply it is home.
+- [ ] [US-002](../03-analysis/refined-user-stories.md#us-002) · TC-M07 — Retain the last selection. Update the heading, map and panels together. Mark missing risk with a question mark and text.
 
-Review — reviewer / decision / date / evidence link: unassigned.
+Record reviewer, decision, date and evidence here before closing the task.

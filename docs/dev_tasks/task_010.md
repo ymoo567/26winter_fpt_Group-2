@@ -1,17 +1,15 @@
-# TASK-010 · Assess the prediction target and horizon
+# TASK-010 · Review sample time and model evidence
 
-**SE · P1 · Awaiting review**
+**SE · Review · Awaiting review**
 
-[Plan](../05-development/dev_plan.md) · [US-009](../03-analysis/refined-user-stories.md#us-009) · [D03 D04](../04-design/architecture.md) · [TC-009](../07-verification/test-plan.md)
+[Development plan](../05-development/dev_plan.md) · [Matrix](../03-analysis/traceability-matrix.md) · [Test plan](../07-verification/test-plan.md)
 
-**Inputs** — FR-009 · F03 F14 · Prerequisite tasks 004.
+**Prerequisites** — 004
 
-Check historical coverage from 2020 if available. Compare a persistence or frequency baseline with proposed ML/DL candidates using past-only inputs. Document false alarms and missed events for classifications.
+Review the sample onset time with the BA. Document missing evidence for a future validated horizon. No live inference is required.
 
-## Verification
+## Review checks
 
-- [ ] Review a proposed forecast against dated observations. Document target, horizon, input availability at issue time, chronological split, baseline and evaluation measures.
-- [ ] No reliable event labels or aligned observations exist. Record a no-go decision for live estimates. Retain a labeled demonstration only.
-- [ ] Attach the change or decision and supporting test evidence.
+- [ ] [US-009](../03-analysis/refined-user-stories.md#us-009) · TC-M12 — Mark example time as simulated. Hide unsupported times and never derive an evacuation deadline.
 
-Review — reviewer / decision / date / evidence link: unassigned.
+Record reviewer, decision, date and evidence here before closing the task.
