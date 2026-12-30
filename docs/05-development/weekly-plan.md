@@ -8,23 +8,23 @@
 
 ## Tasks
 
-Effort is in person-days. From and To are planned work dates. Due is the deadline (Da Nang time). SE = Software Engineer.
+Effort is in person-days. From and To are planned work dates. Due is the deadline (Da Nang time). SE = Software Engineer. † = proposed, pending team confirmation.
 
 | No. | Task | PIC | Effort | From | To | Due | Status | Notes |
 |---|---|---|---:|---|---|---|---|---|
 | 1 | Finalize and submit plan | PM | 0.5 | Dec 29 | Dec 29 | Before 08:00 Dec 30 | 🟢 Done | Initial plan sent |
 | 2 | Share [F01–F13](../02-requirements/feature-list.md) with PO | BA | 1 | Dec 29 | Dec 31 | Before 08:00 ICT on Dec 31 | 🟠 In Review | Subject to data review |
-| 3 | Verify APIs and collect rainfall | SE | TBD | Dec 29 | Jan 4 | Jan 6 | 🔵 In Progress | Share sample early |
-| 4 | Build a trial model on partial data | TBD | TBD | Dec 30 | TBD | TBD | 🔵 In Progress | Exploratory only |
+| 3 | Verify APIs and collect rainfall | SE | 1.5† | Dec 29 | Jan 4 | Jan 6 | 🔵 In Progress | Share sample early |
+| 4 | Build a trial model on partial data | Developer† | 1† | Dec 30 | Jan 4† | Jan 5† | 🔵 In Progress | Exploratory only |
 | 5 | Select stack with SE | Developer | 0.5 | Dec 30 | Dec 30 | Jan 6 | ⚪ Not Started | Agree on data fields |
-| 6 | Review dashboard mock-up | Designer | TBD | Dec 30 | Dec 30 | Dec 30 | 🟠 In Review | Languages and legend |
+| 6 | Review dashboard mock-up | Designer | 0.5† | Dec 30 | Dec 30 | Dec 30 | 🟠 In Review | Languages and legend |
 | 7 | Set up development environment | Developer | 0.5 | Dec 31 | Dec 31 | Jan 6 | ⚪ Not Started | Local sample data |
 | 8 | Integrate public APIs | SE | 2 | Dec 31 | Jan 4 | Jan 6 | ⚪ Not Started | Area selection |
 | 9 | Build map, rainfall and alert panels | Developer | 2 | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | Label simulations |
 | 10 | Review [Week 1 tests](../07-verification/test-plan.md) | Tester | 1 | Dec 31 | Dec 31 | Jan 6 | ⚪ Not Started | Missing or stale data |
-| 11 | List flood events with sources | BA | TBD | Dec 30 | Jan 4 | Jan 6 | ⚪ Not Started | Date, area, source |
-| 12 | Clean rainfall and match events | SE | TBD | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | Zero vs. missing |
-| 13 | Analyze rainfall and build summary | BA | TBD | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | Charts and P95 |
+| 11 | List flood events with sources | BA | 1.5† | Dec 30 | Jan 4 | Jan 6 | ⚪ Not Started | Date, area, source |
+| 12 | Clean rainfall and match events | SE | 1† | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | Zero vs. missing |
+| 13 | Analyze rainfall and build summary | BA | 1.5† | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | Charts and P95 |
 | 14 | Test MVP and report defects | Tester | 1 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started | Mobile and data checks |
 | 15 | Deploy MVP on free hosting | SE | 0.5 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started | Rehearse Jan 5 |
 | 16 | Lead final review and demo | PM | 0.5 | Jan 6 | Jan 6 | Jan 6 | ⚪ Not Started | Record PO feedback |
@@ -60,7 +60,7 @@ Record the evidence before selecting the Week 2 model. A large download alone do
 | Too few flood records | Predict whether the next 24-hour rainfall total exceeds the 95th percentile of comparable training-period totals. Check rainfall so far, humidity and soil moisture available at prediction time. Label results as heavy-rain probability. |
 | Missing inputs or uncertain coverage | Document the gap and confirm a reduced scope with the PO. Keep the real-rainfall demo. |
 
-**Decision log** — Matched events by year: TBD · Coverage gaps: TBD · Selected target and rationale: TBD · BA to record on Jan 5.
+**Decision log** — Jan 4 — Count matched events by year and document coverage gaps. Jan 5 — BA records the target and rationale after review. Proposed target† — flood probability if coverage permits, otherwise assess the 24-hour heavy-rain fallback.
 
 ## Jan 6 · Acceptance checklist
 
