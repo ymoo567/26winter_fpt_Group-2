@@ -8,16 +8,25 @@
 
 ## Shared task list
 
-Each row has a lead for coordination and teammates who share the work. Proposed roles and dates are open to team confirmation. **To** is the planned handoff. **Due** is the PO deadline. SE = Software Engineer.
+Each row has a lead for coordination and teammates who share the work. Proposed roles and dates are open to team confirmation. **To** is the planned handoff. **Due** is the task deadline. Effort is in person-days. TBD estimates need team confirmation. SE = Software Engineer.
 
-| ID | Task | Lead | Contributors | From | To | Due | Status | Notes |
-|---|---|---|---|---|---|---|---|---|
-| W1-01 | Collect Da Nang rainfall data | SE | Developer, BA | Dec 29 | Jan 4 | Jan 6 | 🔵 In Progress | Share the first usable sample early. Record source, location, dates, units, time zone and gaps. |
-| W1-02 | Build the flood-event list | BA | PM, Tester | Dec 30 | Jan 4 | Jan 6 | ⚪ Not Started | One row per event with date, area and source link. Merge duplicate reports and flag uncertain dates. |
-| W1-03 | Clean and align the data | SE | Tester, Developer | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | Start with the sample. Check duplicates, units and local dates. Distinguish zero from missing rain. Match events by date and area. |
-| W1-04 | Create the rainfall summary page | BA | Designer, SE | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | Prepare the layout now. Recalculate all statistics and charts on the cleaned data. |
-| W1-05 | Build the working MVP | Developer | Designer, SE | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | Start with a real sample file. Display location, date, rainfall in mm, source and gaps. Live API access is optional. |
-| W1-06 | Check data sufficiency and review all three outputs | PM | All roles | Jan 4 | Jan 6 | Jan 6 | ⚪ Not Started | Jan 4 inventory, Jan 5 target decision, Jan 6 demo. Tester compares app values and charts with cleaned rows. |
+| No. | Task | Lead | Contributors | Effort | From | To | Due | Status | Notes |
+|---|---|---|---|---:|---|---|---|---|---|
+| 1 | Finalize and submit the plan | PM | All roles | 0.5 | Dec 29 | Dec 29 | Before 08:00 Dec 30 | 🟢 Done | Track changes here. |
+| 2 | Review [mock-up items M01–M15](../02-requirements/feature-list.md) with the PO | BA | All roles | 1 | Dec 29 | Dec 30 | Jan 6 | 🟠 In Review | Identify the subset needed for the three Week 1 outputs. |
+| 3 | Verify public APIs and collect Da Nang rainfall | SE | Developer, BA | TBD | Dec 29 | Jan 4 | Jan 6 | 🔵 In Progress | Share a real sample early. Record source, area, dates, units, time zone and gaps. |
+| 4 | Build the flood-event list | BA | PM, Tester | TBD | Dec 30 | Jan 4 | Jan 6 | ⚪ Not Started | Record date, area and source link for every event. Merge duplicates and flag uncertainty. |
+| 5 | Draft and refine [user stories](../03-analysis/user-stories.md) | BA | Designer, Tester | TBD | Dec 30 | Dec 30 | Dec 30 | 🟠 In Review | After design review, check [acceptance criteria](../03-analysis/refined-user-stories.md) against the screens. |
+| 6 | Review the dashboard mock-up and [UML diagrams](../04-design/architecture.md) | Designer | SE, BA | TBD | Dec 30 | Dec 30 | Dec 30 | 🟠 In Review | Designer checks language selection and missing data. SE checks architecture and flow. Sketch only if needed. |
+| 7 | Prepare the [development plan](dev_plan.md) and [task files](../dev_tasks/) | PM | Developer, SE | TBD | Dec 30 | Dec 30 | Dec 30 | 🟠 In Review | Link tasks to refined stories and identify dependencies. |
+| 8 | Review development tasks before implementation | PM | All roles | TBD | Dec 30 | Dec 30 | Dec 30 | ⚪ Not Started | Resolve feedback and confirm owners, effort and handoffs. |
+| 9 | Select the stack and set up the environment | Developer | SE | 1 | Dec 30 | Dec 31 | Jan 6 | ⚪ Not Started | Agree on the stack Dec 30 and run the app locally Dec 31. |
+| 10 | Clean rainfall and match events | SE | Tester, Developer | TBD | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | Start with the sample. Check duplicates, units and local dates. Separate zero from missing rain. Match by date and area. |
+| 11 | Explore rainfall and build the summary page | BA | Designer, SE | TBD | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | Prepare charts on the sample and rerun the statistics below on cleaned data. |
+| 12 | Integrate rainfall and build the MVP | Developer | SE, Designer | 4 | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | SE connects the API or real export by Jan 4. Show area map, rainfall bars, date, mm, source and gaps. Label any simulated risk header clearly. |
+| 13 | Check flood coverage and choose the prediction target | PM | BA, SE, Tester | TBD | Jan 4 | Jan 5 | Jan 6 | ⚪ Not Started | Record the evidence and PO decision below. |
+| 14 | Prepare scenarios, review UI and report defects | Tester | Designer, Developer | 2.5 | Dec 31 | Jan 6 | Jan 6 | ⚪ Not Started | Draft [tests](../07-verification/test-plan.md) Dec 31. On Jan 5–6 verify values and charts against cleaned rows, review risk labels and retest fixes. |
+| 15 | Deploy and demonstrate all three outputs | PM | SE, All roles | 1 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started | SE deploys on free hosting. PM leads the Jan 6 review using the checklist below. |
 
 ## Jan 4–5 · Choose the prediction target
 
