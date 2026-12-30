@@ -7,14 +7,14 @@ A one-month web project to help local Vietnamese and foreign residents in Da Nan
 
 ## Feature list → Mobile mockup
 
-The [feature list (F01–F15)](docs/02-requirements/feature-list.md) defines the proposed functions for the demo. The mobile mockup illustrates how residents use them. Each feature and its corresponding mockup item share the same number, such as F06 and M06 for the seven-day rainfall forecast.
+The [feature list (F01–F12)](docs/02-requirements/feature-list.md) defines the proposed functions for the demo. The mobile mockup illustrates how residents use them. Each feature and its corresponding mockup item share the same number, such as F06 and M06 for the seven-day rainfall forecast.
 
 | Features | Mockup items | What to review |
 |---|---|---|
-| F01–F03 · Language and location | M01–M03 | Choose a language and area or skip setup. |
-| F04–F07 · Flood risk and rainfall | M04–M07 | Check current risk, the three-day outlook and seven days of rainfall. Switch areas on the map or list. |
-| F08–F10 · Warnings and preparation | M08–M10 | Review the changing header and priority action. Preview a sample route. |
-| F11–F15 · Evacuation and shelter guidance | M11–M15 | Explore the simulated route, flood onset time, shelter and flooded-street scenario. |
+| F01–F02 · Language and location | M01–M03 | Choose a language and area or skip setup. |
+| F03–F06 · Flood risk and rainfall | M04–M07 | Check current risk, the three-day outlook and seven days of rainfall. Switch areas on the map or list. |
+| F07–F08 · Warnings and preparation | M08–M10 | Review the changing header and priority action. Preview a sample route. |
+| F08–F09 · Evacuation and shelter guidance | M11–M15 | Explore the simulated route, flood onset time, shelter and flooded-street scenario. |
 
 For January 6, start with the area and rainfall flow. Enter emergency scenarios only through demo controls.
 
@@ -31,7 +31,7 @@ The [original proposal](https://github.com/ymoo567/26winter_fpt_Group-2/blob/8d6
 
 Follow the teaching workflow before starting a task.
 
-1. Read the [BRD](docs/02-requirements/BRD.md) and [feature list (F01–F15)](docs/02-requirements/feature-list.md), then check the mockup against each feature. SRS and SAP are optional background.
+1. Read the [BRD](docs/02-requirements/BRD.md) and [feature list (F01–F12)](docs/02-requirements/feature-list.md), then check the mockup against each feature. SRS and SAP are optional background.
 2. Compare [initial stories](docs/03-analysis/user-stories.md) with the [4+1 architecture diagrams](docs/04-design/architecture.md).
 3. Review [refined stories](docs/03-analysis/refined-user-stories.md) and [traceability](docs/03-analysis/traceability-matrix.md).
 4. Open the [development plan](docs/05-development/dev_plan.md), review the [individual tasks](docs/dev_tasks/) and use the [test plan](docs/07-verification/test-plan.md).
