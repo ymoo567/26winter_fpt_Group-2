@@ -6,7 +6,7 @@
 
 Imagine someone in Da Nang checking their phone before leaving home. Can they see how much rain is expected, whether their area is flood-prone, and whether a warning is active?
 
-**Proposed audience** — Residents and visitors. Confirm who to prioritize with the PO.
+**Audience (SRC-006)** — Local Vietnamese residents and foreigners living in Da Nang. Test language selection and neighborhood recognition with both groups.
 
 ## What the PO asked for
 
@@ -36,7 +36,7 @@ Review the [20 prioritized features and seven benchmarks](../02-requirements/fea
 
 ## Questions for the team and PO
 
-1. Who should we design for first, and what decision are they trying to make?
+1. Which daily decision should each resident group be able to make after checking the dashboard?
 2. Does “at risk” mean historically flood-prone, currently under warning, or predicted to flood? Which can we support with public data?
 3. Is an on-screen warning enough for the first draft? Should we add notifications later?
 4. For the one-month ML/DL goal, can we estimate local flood risk directly or use river level as an intermediate target? What observations can we use to check the result?
@@ -45,7 +45,7 @@ Keep historical risk, official warnings and experimental predictions clearly lab
 
 ## Decisions to record after discussion
 
-- Primary user and use case —
+- Priority use case for both resident groups —
 - Features selected for 6 Jan —
 - Data sources to verify and who will check them —
 - Ideas to revisit later this month —

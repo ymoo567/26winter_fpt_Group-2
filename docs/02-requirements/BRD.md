@@ -2,7 +2,9 @@
 
 ## 1. Document control
 
-v0.4 · 29 Dec 2026 · Draft for review · BA maintains the document · Mike coordinates review with Gem.
+v0.5 · 30 Dec 2026 · Draft for review · BA maintains the document · Mike coordinates review with Gem.
+
+**v0.5** — Updated resident profiles from SRC-006. See [software requirements](SRS.md) and [traceability](../03-analysis/traceability-matrix.md). No new operational warning or routing authority is assumed.
 
 **v0.4** — Added proposed BR-007 through BR-013 from the [team feature list](feature-list.md) (SRC-004). The previous checklist score has not been reassessed for this revision.
 
@@ -14,11 +16,11 @@ v0.4 · 29 Dec 2026 · Draft for review · BA maintains the document · Mike coo
 
 Help people in Da Nang check expected rain, local hazards and active warnings before leaving home. The first review is on 6 January 2027.
 
-**Vision** — Give residents and visitors one place to interpret local rainfall and hazards without confusing a forecast with an official alert. The one-month project will also assess whether public data can support a useful experimental prediction.
+**Vision** — Give local Vietnamese and foreign residents one place to interpret local rainfall and hazards without confusing a forecast with an official alert. The one-month project will also assess whether public data can support a useful experimental prediction.
 
 ## 3. Problem and workflows
 
-A visitor looking at a flood-prone street needs to know whether the map describes past exposure or an active warning. The team needs to validate this use case with residents and visitors.
+A foreign resident looking at a flood-prone street needs to know whether the map describes past exposure or an active warning. The team needs to validate this use case with local Vietnamese and foreign residents.
 
 **Current workflow (hypothesis)** — A person checks a weather forecast, looks up the area separately and searches for a warning. The sources may cover different places or times. Validate this with users before claiming a time saving.
 
@@ -52,12 +54,12 @@ The PO requested the map, forecast, flood information and warnings. Terrain and 
 
 ## 6. Stakeholders and scenarios
 
-See [user needs and team responsibilities](../01-intake/stakeholders.md). The primary user is still open.
+See [user needs and team responsibilities](../01-intake/stakeholders.md). Both resident groups are in scope.
 
 | Proposed user | Context and experience | Review scenario |
 |---|---|---|
-| Resident (STK-001) | Knows the neighborhood, may have no forecasting experience | Before commuting, compare today's rain forecast with a warning for the selected area. |
-| Visitor (STK-002) | Unfamiliar with local geography and hazard terminology | Check a destination marked flood-prone and explain whether a warning is active. |
+| Local Vietnamese resident (STK-001) | Knows the neighborhood, may have no forecasting experience | Before commuting, compare today's rain forecast with a warning for the selected area. |
+| Foreign resident (STK-002) | May prefer a different language or place-name spelling | Check a destination marked flood-prone and explain whether a warning is active. |
 | PO (STK-003) | Reviews scope and demo readiness | Ask the team to demonstrate a feed outage and identify simulated layers. |
 
 Internal roles: PM coordinates scope, BA maintains evidence, designer checks labels, developer builds the user flow, software engineer verifies feeds and tester records results. External parties include data publishers and warning authorities. Sponsor identity and provider contacts remain open (OQ-005).
@@ -152,7 +154,7 @@ Suggested owners and review dates, not confirmed assignments.
 
 | ID | Question | Owner | Target |
 |---|---|---|---|
-| OQ-001 | Which user and flood-risk definition take priority? | BA + PO | 30 Dec 2026 |
+| OQ-001 | Which resident scenarios and flood-risk definition take priority? | BA + PO | 30 Dec 2026 |
 | OQ-002 | Which sources support each layer, elevation reference and freshness limit? | Software engineer | 31 Dec 2026 |
 | OQ-003 | Include terrain and landslides on 6 Jan? Is an on-screen warning enough? | PM + PO | 31 Dec 2026 |
 | OQ-004 | Can local risk be estimated directly or via river level? Confirm in-house AI scope, horizon, thresholds and validation observations. | Developer + software engineer | 6 Jan 2027 |

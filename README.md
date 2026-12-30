@@ -1,6 +1,6 @@
 # AI-Based Flood Prediction and Early Warning System Using Public Environmental Data (Da Nang)
 
-A one-month web project to help residents and visitors in Da Nang, Vietnam, check rainfall forecasts, identify flood-prone areas and see whether a warning applies to their location.
+A one-month web project to help local Vietnamese and foreign residents in Da Nang, Vietnam, check rainfall forecasts, identify flood-prone areas and see whether a warning applies to their location.
 
 [Week 1 plan](docs/05-development/weekly-plan.md) due **before 08:00 on 30 Dec 2026** · **First MVP draft** — 6 January 2027  
 [Read the team discussion draft](./docs/01-intake/intent.md) · [BRD draft](docs/02-requirements/BRD.md) · [SDLC reference](https://github.com/ymoo567/SDLC-Prompt-Checklist)
@@ -35,15 +35,26 @@ Show estimated risk as Low, Medium or High with a text legend. Missing inputs me
 - For the ML/DL comparison, confirm how to estimate local flood risk, a forecast horizon and observations for evaluation. Compare both models with a simple baseline on a later, unseen period.
 - Treat the prototype as a research demo. Refer to official warnings for safety decisions.
 
+## Design review · 30 Dec 2026
+
+Follow the teaching workflow before starting a task.
+
+1. Read the [BRD](docs/02-requirements/BRD.md), [SRS](docs/02-requirements/SRS.md) and [SAP working assumptions](docs/04-design/SAP.md).
+2. Compare [initial stories](docs/03-analysis/user-stories.md) with the [4+1 architecture diagrams](docs/04-design/architecture.md).
+3. Review [refined stories](docs/03-analysis/refined-user-stories.md) and [traceability](docs/03-analysis/traceability-matrix.md).
+4. Open the [development plan](docs/05-development/dev_plan.md), review the [individual tasks](docs/dev_tasks/) and use the [test plan](docs/07-verification/test-plan.md).
+
+The mobile mock-up illustrates four languages, local risk, rainfall and sample routes. These are design proposals. The prototype does not provide verified emergency guidance.
+
 ## How the team works
 
-We adapt the [SDLC checklist workflow](https://github.com/ymoo567/SDLC-Prompt-Checklist/blob/HEAD/step-by-step-guidance.md) to a six-person team. The intake and BRD are drafts for review. Later phases are proposed.
+We adapt the [SDLC checklist workflow](https://github.com/ymoo567/SDLC-Prompt-Checklist/blob/HEAD/step-by-step-guidance.md) to a six-person team. The design and tasks are drafts for team review.
 
 | Phase | Output | Suggested lead |
 | --- | --- | --- |
 | Intake | [User needs and open questions](./docs/01-intake/intent.md) | PM + team |
 | Requirements | [BRD draft](docs/02-requirements/BRD.md) — Business Requirements Document (BRD) covering users, goals and scope | Business Analyst |
-| Analysis | `docs/03-analysis/` — Product Requirements Document (PRD) with priorities and acceptance criteria | Business Analyst + PM |
+| Analysis | `docs/03-analysis/` — User stories, acceptance criteria and traceability | Business Analyst + PM |
 | Design | `docs/04-design/` — Map mock-up, data sources and API decisions | Designer + Software Engineer |
 | Planning | [Week 1 plan](docs/05-development/weekly-plan.md) — Weekly tasks, owners and deadlines | PM |
 | Implementation | Working map, forecast and warning flow in the application code | Developer + Software Engineer |
@@ -55,7 +66,7 @@ Use **Notion** for assignments and meeting notes, **GitHub** for code and review
 
 ## Next decisions
 
-- [ ] Confirm the primary user and first demo scenario with the PO.
+- [ ] Confirm the first demo scenario for both resident groups with the PO.
 - [ ] Check which sources cover Da Nang, their geographic detail and how often they update.
 - [ ] Decide which map layers can ship in the first draft and whether on-screen warnings are sufficient.
 - [ ] Confirm each estimate with its task owner. Keep the BRD and PRD as internal working notes.
