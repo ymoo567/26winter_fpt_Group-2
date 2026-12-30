@@ -10,25 +10,27 @@
 
 Effort is in person-days. From and To are planned work dates. Due is the deadline (Da Nang time). SE = Software Engineer.
 
-| No. | Task | PIC | Effort | From | To | Due | Status |
-|---|---|---|---:|---|---|---|---|
-| 1 | Finalize and submit plan | PM | 0.5 | Dec 29 | Dec 29 | Before 08:00 Dec 30 | 🟢 Done |
-| 2 | Share [F01–F12](../02-requirements/feature-list.md) with PO | BA | 1 | Dec 29 | Dec 31 | Before 08:00 ICT on Dec 31 | 🟠 In Review |
-| 3 | Verify APIs and collect rainfall | SE | TBD | Dec 29 | Jan 4 | Jan 6 | 🔵 In Progress |
-| 4 | Select stack with SE | Developer | 0.5 | Dec 30 | Dec 30 | Jan 6 | ⚪ Not Started |
-| 5 | Review dashboard mock-up | Designer | TBD | Dec 30 | Dec 30 | Dec 30 | 🟠 In Review |
-| 6 | Set up development environment | Developer | 0.5 | Dec 31 | Dec 31 | Jan 6 | ⚪ Not Started |
-| 7 | Integrate public APIs | SE | 2 | Dec 31 | Jan 4 | Jan 6 | ⚪ Not Started |
-| 8 | Build map, rainfall table and alert UI | Developer | 2 | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started |
-| 9 | Prepare test scenarios | Tester | 1 | Dec 31 | Dec 31 | Jan 6 | ⚪ Not Started |
-| 10 | List flood events with sources | BA | TBD | Dec 30 | Jan 4 | Jan 6 | ⚪ Not Started |
-| 11 | Clean rainfall and match events | SE | TBD | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started |
-| 12 | Analyze rainfall and build summary | BA | TBD | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started |
-| 13 | Test MVP and report defects | Tester | 1 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started |
-| 14 | Deploy MVP on free hosting | SE | 0.5 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started |
-| 15 | Lead final review and demo | PM | 0.5 | Jan 6 | Jan 6 | Jan 6 | ⚪ Not Started |
+| No. | Task | PIC | Effort | From | To | Due | Status | Notes |
+|---|---|---|---:|---|---|---|---|---|
+| 1 | Finalize and submit plan | PM | 0.5 | Dec 29 | Dec 29 | Before 08:00 Dec 30 | 🟢 Done | Initial plan sent |
+| 2 | Share [F01–F12](../02-requirements/feature-list.md) with PO | BA | 1 | Dec 29 | Dec 31 | Before 08:00 ICT on Dec 31 | 🟠 In Review | Subject to data review |
+| 3 | Verify APIs and collect rainfall | SE | TBD | Dec 29 | Jan 4 | Jan 6 | 🔵 In Progress | Share sample early |
+| 4 | Select stack with SE | Developer | 0.5 | Dec 30 | Dec 30 | Jan 6 | ⚪ Not Started | Agree on data fields |
+| 5 | Review dashboard mock-up | Designer | TBD | Dec 30 | Dec 30 | Dec 30 | 🟠 In Review | Languages and legend |
+| 6 | Set up development environment | Developer | 0.5 | Dec 31 | Dec 31 | Jan 6 | ⚪ Not Started | Local sample data |
+| 7 | Integrate public APIs | SE | 2 | Dec 31 | Jan 4 | Jan 6 | ⚪ Not Started | Area selection |
+| 8 | Build map, rainfall and alert panels | Developer | 2 | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | Label simulations |
+| 9 | Review [Week 1 tests](../07-verification/test-plan.md) | Tester | 1 | Dec 31 | Dec 31 | Jan 6 | ⚪ Not Started | Missing or stale data |
+| 10 | List flood events with sources | BA | TBD | Dec 30 | Jan 4 | Jan 6 | ⚪ Not Started | Date, area, source |
+| 11 | Clean rainfall and match events | SE | TBD | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | Zero vs. missing |
+| 12 | Analyze rainfall and build summary | BA | TBD | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | Charts and P95 |
+| 13 | Test MVP and report defects | Tester | 1 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started | Mobile and data checks |
+| 14 | Deploy MVP on free hosting | SE | 0.5 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started | Rehearse Jan 5 |
+| 15 | Lead final review and demo | PM | 0.5 | Jan 6 | Jan 6 | Jan 6 | ⚪ Not Started | Record PO feedback |
 
-## Notes
+## Delivery details
+
+- **6–9** — Start with the local prototype. For Jan 6, select one area, show seven daily rainfall bars and keep warning status separate from risk estimates. Verify real rainfall against its source.
 
 - **2** — Team discussion is complete. BA posts the current proposal once in the PO group chat on Dec 31 before 08:00. The seven core features (F01–F07) and five additions (F08–F12) cover the month and may change after data review.
 - **3, 7–8** — Share a real rainfall sample early. Label simulated warnings clearly.
@@ -70,6 +72,8 @@ For each analysis, state the question, method and reason, assumptions, result an
 ## Tracking
 
 **Daily plan report (PM)** — Each day, update the weekly plan with the latest task statuses, schedule changes and blockers. Share a screenshot of the updated plan with the PO.
+
+Before updating this table, compare the latest [BRD](../02-requirements/BRD.md), [feature list](../02-requirements/feature-list.md), [story and design mapping](../03-analysis/traceability-matrix.md), [development plan](dev_plan.md), [task files](../dev_tasks/) and [test plan](../07-verification/test-plan.md). Reconcile changes to scope, owners and dates. Flag conflicts in Notes. A proposal alone does not establish progress.
 
 Update Status and Notes with evidence links, gaps and next steps. Append new work only when needed for these outputs. Design and testing are part of the tasks above. Model training starts in Week 2.
 
