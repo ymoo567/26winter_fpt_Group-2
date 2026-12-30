@@ -2,7 +2,7 @@
 
 [Project overview](../../README.md) · [BRD](BRD.md) · [Week 1 plan](../05-development/weekly-plan.md) · [Detailed feature checks](#detailed-feature-checks)
 
-**Team proposal** — The Product Owner will review seven core features (F01–F07) and five additions (F08–F12). Priorities apply to the one-month proposal. [Feature traceability](../03-analysis/traceability-matrix.md) connects stories, design, tasks and tests. Use F01–F12 across the project documents.
+**Team proposal** — The Product Owner will review seven core features (F01–F07) and six additions (F08–F13). Priorities apply to the one-month proposal. [Feature traceability](../03-analysis/traceability-matrix.md) connects stories, design, tasks and tests. Use F01–F13 across the project documents.
 
 **6 January walkthrough** — Select a location or date and verify a real rainfall value against the source. Label any simulated risk or warning. The [Week 1 checklist](../05-development/weekly-plan.md) also requires cleaned rainfall data, an event list with sources and a one-page analysis.
 
@@ -27,10 +27,11 @@
 | F10 | Historical Flood Photos | Search by area and date. View photos taken during past floods or open the original reports to see the documented impact. |
 | F11 | Local Flood News Summaries | Catch up on local flooding through short summaries with dates, publishers and links to the original articles. |
 | F12 | Community Flood Reports | Share local observations, photos and updates. View moderated reports in a community feed separate from official warnings. |
+| F13 | Terrain & Landslide Risk Map | Toggle low-lying areas and landslide-prone zones separately. Check the source and coverage of each layer. |
 
 ## Detailed feature checks
 
-Expand a feature for its acceptance checks. Of the 90 checks, **44 are Must Have** and **46 are Plus**. Nine Plus options extend the core features. The remaining 37 belong to F08–F12.
+Expand a feature for its acceptance checks. Of the 93 checks, **44 are Must Have** and **49 are Plus**. Nine Plus options extend the core features. The remaining 40 belong to F08–F13.
 
 <details>
 <summary><strong>F01 · Language Picker</strong> — 4 Must Have · 1 Plus</summary>
@@ -215,6 +216,19 @@ Expand a feature for its acceptance checks. Of the 90 checks, **44 are Must Have
 | F12.8 | Flag a post | Plus | Allow flags for errors, duplicates and exposed personal information. |
 | F12.9 | Review and expiry | Plus | Let moderators review flags and hide posts. Remove expired observations from current views. |
 | F12.10 | Show a report at cell level | Plus | Limit public map markers to the reporting cell. A community report cannot change the risk level or official warning status. |
+
+</details>
+
+<details>
+<summary><strong>F13 · Terrain & Landslide Risk Map</strong> — 3 Plus</summary>
+
+Proposed for review after data collection. Check Da Nang coverage, reliability, resolution and development effort before scheduling. Optional for the Jan 6 demo.
+
+| ID | Subfeature | Priority | Acceptance check |
+|---|---|---|---|
+| F13.1 | Low-lying areas | Plus | Toggle the elevation layer and read the elevation units and criterion used to highlight low ground. Keep it separate from observed flooding. |
+| F13.2 | Landslide susceptibility | Plus | Toggle a sourced susceptibility map independently. Explain its classes in the legend. Do not infer landslide risk from elevation alone or present it as a live warning. |
+| F13.3 | Coverage and gaps | Plus | Show the source, date and spatial resolution for each layer. Mark areas without data as Unknown and unavailable layers as Unavailable. |
 
 </details>
 
