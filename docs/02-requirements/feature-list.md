@@ -1,64 +1,44 @@
-# Feature list · Da Nang
+# Feature list · Da Nang flood alerts
 
 [Project overview](../../README.md) · [BRD](BRD.md) · [Week 1 plan](../05-development/weekly-plan.md)
 
-**Team proposal · 29 Dec 2026 · SRC-004** — The team proposed these priorities for review against mentor requests, user value, public data availability and one-month feasibility. The PO still needs to confirm the release scope.
+**Scope** — The 15 numbered items below follow the Korean mockup in screen order. Related IDs refer to the earlier feature list and proposed additions. The mockup does not assign release priorities.
 
-**6 January walkthrough** — Choose an area on the map, read the seven-day rainfall table and check warning status. Show source and freshness. Use clearly marked simulations for missing demo inputs. A working walkthrough does not validate a flood model.
+**Simulation only** — The mockup uses example risk levels, rainfall, times, shelters and routes. Its alerts are estimates, not official evacuation orders. Do not use this demo for real evacuation decisions.
 
-## Must Have · Proposed one-month MVP
+## 1. First launch
 
-| ID | Feature | What the user can check | BRD |
+| No. | Feature | What the user sees or does | Related IDs |
 |---|---|---|---|
-| F01 | Interactive Map of Da Nang | Zoom and pan across the city. | BR-006 |
-| F02 | Flood-Prone Area Visualization | Identify areas susceptible to flooding using available hazard data. | BR-002 |
-| F03 | Flood Risk Prediction | See estimated future risk for a selected area and a stated time window. | BR-007 |
-| F04 | Color-Coded Risk Levels and Legend | Read Low, Medium, High or Unknown alongside the colors. | BR-008 |
-| F05 | 7-Day Rainfall Forecast | Compare daily rainfall for seven days. Use a table for the PO demo. A chart can supplement it. | BR-001 |
-| F06 | Latest Rainfall Monitoring | Check the latest rainfall value and whether it is measured or estimated. | BR-009 |
-| F07 | Location Search | Find a named place within Da Nang. | BR-010 |
-| F08 | Location-Based Detailed Information | Inspect rainfall, risk and forecast details for the selected area. | BR-011 |
-| F09 | Flood Early Warning Banner | See elevated estimated risk separately from official warning status. | BR-005, BR-012 |
-| F10 | Data Source and Update Time Display | See the provider, update time and any missing data. | BR-013 |
+| 01 | Language selection | Start in the device language when supported. Choose Tiếng Việt, English, 한국어 or 中文. Change the language later from the top-right menu. | F21 |
+| 02 | Choose a home area | Tap “Use current location” or choose a neighbourhood from a list. The intended flow remembers the selection and opens the home screen on the next visit. | F07, F16, F22 |
+| 03 | Skip setup | Tap “Maybe later” to open the home screen without sharing a location. Choose an area later. | F22 |
 
-## Should Have · Recommended
+## 2. Everyday overview
 
-| ID | Feature | User outcome |
-|---|---|---|
-| F11 | Cumulative Rainfall Monitoring | Compare totals over the previous 24, 48 and 72 hours. |
-| F12 | Flood Risk Timeline | Explore predicted risk by date or time. |
-| F13 | River Water Level and Discharge Monitoring | Compare available river level and flow trends. |
-| F14 | Flood Risk Factor Explanation | See the main factors behind an estimate. |
-| F15 | Map Layer Selection | Toggle rainfall, rivers, susceptibility and predicted risk independently. |
-| F16 | Current Location Detection | Opt in to location access or continue with manual selection. |
-| F17 | Emergency Shelter and Safety Information | Find verified shelters, official notices and guidance. |
+| No. | Feature | What the user sees or does | Related IDs |
+|---|---|---|---|
+| 04 | Current risk | See Low, Medium, High or Unknown in large text with a distinct colour and icon. The screen shows an update time and identifies the estimate as unofficial. | F03, F04, F10 |
+| 05 | Three-day risk outlook | Compare one risk level per day for today and the following two days. | F12 |
+| 06 | Seven-day rainfall chart | Compare forecast rainfall in millimetres using seven daily bars. | F05 |
+| 07 | Area map and list | Select another area to update the overview. A question mark and a no-data message identify areas where risk is unknown. | F01, F08 |
 
-## Could Have · Optional
+## 3. Prepare for rising risk
 
-| ID | Feature | User outcome |
-|---|---|---|
-| F18 | Historical Flood Records | Explore events by date and place. |
-| F19 | Observed Flood Extent Map | Check observed flooding from available official or satellite data. |
-| F20 | Favorite Locations and Alert Notifications | Save places and opt in to relevant alerts. |
+| No. | Feature | What the user sees or does | Related IDs |
+|---|---|---|---|
+| 08 | Warning header | The top of the home screen turns yellow and the message changes to “Get ready” as risk rises. | F09 |
+| 09 | One priority action | Read one prominent action for the current situation. | F17 |
+| 10 | Route preview and offline access | Preview the walking route to a shelter before conditions worsen. A saved status indicates that the route is intended to remain available offline. | F23 |
 
-## Interpretation and data checks
+## 4. High risk and evacuation
 
-- **Low, Medium, High** are estimated levels. **Unknown (No data)** means the risk cannot be assessed. Never substitute Low. Keep the text visible alongside color.
-- Distinguish long-term susceptibility (F02), future estimates (F03), official warnings (F09) and observed flooding (F19). The seven-day rainfall window does not determine the flood prediction horizon.
-- Check OpenStreetMap coverage and tile usage terms, weather APIs, historical rainfall, local gauges, discharge, elevation and inundation records. Investigate access back to 2020 and record actual coverage and gaps.
-- Choose the in-house AI scope, horizon and thresholds only after validating data. Label experimental results **Estimated** and sample data **Simulation**.
-- Retain low-lying terrain (BR-003) and landslides (BR-004) as separate team requests outside this ranking. Elevation as a model input does not automatically deliver a terrain layer.
+| No. | Feature | What the user sees or does | Related IDs |
+|---|---|---|---|
+| 11 | Automatic switch to the route | High risk opens the evacuation view. The design also links a tapped alert directly to this screen. Users can return to the overview. | F24 |
+| 12 | Estimated flooding time | See when flooding may begin in the selected area. | F03 |
+| 13 | Flood-aware walking directions | Compare the suggested route with a potentially flooded road. Blue hatching marks areas at risk. A grey dashed line and an X mark the road to avoid. Start or stop guidance and see the next turn, street and distance. | F02, F25, F26 |
+| 14 | One nearby shelter | See one suggested shelter with walking time and distance. The screen also provides a 112 call button. | F17, F28 |
+| 15 | “It’s flooded outside” mode | Switch from walking directions to the mockup’s stay-in-place guidance and emergency checklist. The screen offers a 112 call button and a way back to the route. | F27, F28 |
 
-## Benchmark notes · SRC-004, pp. 1–3
-
-The first four are the team's priority references. Links are from the team PDF. These are design examples, not confirmed data feeds.
-
-| Reference | Design idea |
-|---|---|
-| [Google Flood Hub](https://cities.google/flood-hub) | Local forecasts, river charts and advance alerts |
-| [JMA KIKIKURU](https://www.jma.go.jp/jma/kishou/know/bosai/riskmap_flood.html) | Color legend and changes in short-term risk |
-| [South Korea Flood Hazard Map](https://www.floodmap.go.kr/nation/) | Depth layers, area search and details |
-| [Da Nang Smart City](https://muangap.danang.gov.vn/) | Local observations, reports and shelters |
-| [Copernicus GloFAS](https://global-flood.emergency.copernicus.eu/) | Compare observed and forecast river conditions |
-| [NOAA National Water Prediction Service](https://water.noaa.gov/) | Gauge charts, thresholds and flood history |
-| [UK Check for Flooding](https://check-for-flooding.service.gov.uk/) | Separate current warnings from longer-term exposure |
+**Prototype limits** — Location detection, saved preferences, offline access, notification delivery, live routing and phone calls are illustrated or simulated. The three-day outlook and flooding time are examples. The shelter, route and emergency instructions have not been verified for operational use.
