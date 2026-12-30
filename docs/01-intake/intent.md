@@ -32,7 +32,9 @@ List zoom controls, a legend and distinct risk levels separately. The PO illustr
 
 ## Current baseline · SRC-005
 
-Follow [M01–M15](../02-requirements/feature-list.md) from first launch to the simulated high-risk flow. The header carries the warning and rainfall uses bars. Confirm a companion table for the PO. See the [backlog](../02-requirements/backlog.md) for deferred work.
+The [15 items in the Korean mockup (M01–M15)](../02-requirements/feature-list.md) follow the user from first launch to a simulated high-risk scenario. The header shows the warning, and the chart shows seven days of rainfall. Confirm the companion table with the PO.
+
+The [original proposal (SRC-004)](https://github.com/ymoo567/26winter_fpt_Group-2/blob/8d60e7b247d6d35017d085b9d14fd993151c492d/docs/02-requirements/feature-list.md) lists 20 features (F01–F20) and compares seven services. The [backlog](../02-requirements/backlog.md) shows which parts the demo retains and which are deferred.
 
 ## Questions for the team and PO
 
