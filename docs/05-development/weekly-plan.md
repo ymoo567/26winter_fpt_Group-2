@@ -15,28 +15,28 @@ Effort is in person-days. From and To are planned work dates. Due is the deadlin
 | 1 | Finalize and submit plan | PM | 0.5 | Dec 29 | Dec 29 | Before 08:00 Dec 30 | 🟢 Done | Initial plan sent |
 | 2 | Share [F01–F13](../02-requirements/feature-list.md) with PO | BA | 1 | Dec 29 | Dec 31 | Before 08:00 ICT on Dec 31 | 🟠 In Review | Subject to data review |
 | 3 | Verify APIs and collect rainfall | SE | TBD | Dec 29 | Jan 4 | Jan 6 | 🔵 In Progress | Share sample early |
-| 4 | Select stack with SE | Developer | 0.5 | Dec 30 | Dec 30 | Jan 6 | ⚪ Not Started | Agree on data fields |
-| 5 | Review dashboard mock-up | Designer | TBD | Dec 30 | Dec 30 | Dec 30 | 🟠 In Review | Languages and legend |
-| 6 | Set up development environment | Developer | 0.5 | Dec 31 | Dec 31 | Jan 6 | ⚪ Not Started | Local sample data |
-| 7 | Integrate public APIs | SE | 2 | Dec 31 | Jan 4 | Jan 6 | ⚪ Not Started | Area selection |
-| 8 | Build map, rainfall and alert panels | Developer | 2 | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | Label simulations |
-| 9 | Review [Week 1 tests](../07-verification/test-plan.md) | Tester | 1 | Dec 31 | Dec 31 | Jan 6 | ⚪ Not Started | Missing or stale data |
-| 10 | List flood events with sources | BA | TBD | Dec 30 | Jan 4 | Jan 6 | ⚪ Not Started | Date, area, source |
-| 11 | Clean rainfall and match events | SE | TBD | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | Zero vs. missing |
-| 12 | Analyze rainfall and build summary | BA | TBD | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | Charts and P95 |
-| 13 | Test MVP and report defects | Tester | 1 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started | Mobile and data checks |
-| 14 | Deploy MVP on free hosting | SE | 0.5 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started | Rehearse Jan 5 |
-| 15 | Lead final review and demo | PM | 0.5 | Jan 6 | Jan 6 | Jan 6 | ⚪ Not Started | Record PO feedback |
-| 16 | Build a trial model on partial data | TBD | TBD | Dec 30 | TBD | TBD | 🔵 In Progress | Exploratory only |
+| 4 | Build a trial model on partial data | TBD | TBD | Dec 30 | TBD | TBD | 🔵 In Progress | Exploratory only |
+| 5 | Select stack with SE | Developer | 0.5 | Dec 30 | Dec 30 | Jan 6 | ⚪ Not Started | Agree on data fields |
+| 6 | Review dashboard mock-up | Designer | TBD | Dec 30 | Dec 30 | Dec 30 | 🟠 In Review | Languages and legend |
+| 7 | Set up development environment | Developer | 0.5 | Dec 31 | Dec 31 | Jan 6 | ⚪ Not Started | Local sample data |
+| 8 | Integrate public APIs | SE | 2 | Dec 31 | Jan 4 | Jan 6 | ⚪ Not Started | Area selection |
+| 9 | Build map, rainfall and alert panels | Developer | 2 | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | Label simulations |
+| 10 | Review [Week 1 tests](../07-verification/test-plan.md) | Tester | 1 | Dec 31 | Dec 31 | Jan 6 | ⚪ Not Started | Missing or stale data |
+| 11 | List flood events with sources | BA | TBD | Dec 30 | Jan 4 | Jan 6 | ⚪ Not Started | Date, area, source |
+| 12 | Clean rainfall and match events | SE | TBD | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | Zero vs. missing |
+| 13 | Analyze rainfall and build summary | BA | TBD | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | Charts and P95 |
+| 14 | Test MVP and report defects | Tester | 1 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started | Mobile and data checks |
+| 15 | Deploy MVP on free hosting | SE | 0.5 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started | Rehearse Jan 5 |
+| 16 | Lead final review and demo | PM | 0.5 | Jan 6 | Jan 6 | Jan 6 | ⚪ Not Started | Record PO feedback |
 
 ## Delivery details
 
-- **6–9** — Start with the local prototype. For Jan 6, select one area, show seven daily rainfall bars and keep warning status separate from risk estimates. Verify real rainfall against its source.
+- **7–10** — Start with the local prototype. For Jan 6, select one area, show seven daily rainfall bars and keep warning status separate from risk estimates. Verify real rainfall against its source.
 
 - **2** — The team discussed F01–F12. F13 is proposed for review. BA posts the current proposal once in the PO group chat on Dec 31 before 08:00. The seven core features (F01–F07) and six additions (F08–F13) cover the month and may change after data review.
-- **3, 7–8** — Share a real rainfall sample early. Label simulated warnings clearly.
-- **5, 13** — Designer checks the map legend and warnings on Jan 5. Tester verifies displayed values against the cleaned data.
-- **10–12** — Record each event’s date, area and source. Remove duplicates, align local dates and units, and distinguish missing values from zero. BA and SE review the prediction target together.
+- **3–4, 8–9** — Share a real rainfall sample early. Label simulated warnings clearly.
+- **6, 14** — Designer checks the map legend and warnings on Jan 5. Tester verifies displayed values against the cleaned data.
+- **11–13** — Record each event’s date, area and source. Remove duplicates, align local dates and units, and distinguish missing values from zero. BA and SE review the prediction target together.
 
 <details>
 <summary>Dec 30 design and development reviews</summary>
@@ -76,7 +76,7 @@ For each analysis, state the question, method and reason, assumptions, result an
 
 Before updating this table, compare the latest [BRD](../02-requirements/BRD.md), [feature list](../02-requirements/feature-list.md), [story and design mapping](../03-analysis/traceability-matrix.md), [development plan](dev_plan.md), [task files](../dev_tasks/) and [test plan](../07-verification/test-plan.md). Reconcile changes to scope, owners and dates. Flag conflicts in Notes. A proposal alone does not establish progress.
 
-Update Status and Notes with evidence links, gaps and next steps. Append new work only when needed for these outputs. Design and testing are part of the tasks above. Task 16 uses the first available data to try out the modeling workflow. Dec 30 is the first reported activity date. Confirm the owner and timing with the team. The Jan 4–5 target review and formal Week 2 baseline remain unchanged.
+Update Status and Notes with evidence links, gaps and next steps. Append new work only when needed for these outputs. Design and testing are part of the tasks above. Task 4 uses the first available data to try out the modeling workflow. Dec 30 is the first reported activity date. Confirm the owner and timing with the team. The Jan 4–5 target review and formal Week 2 baseline remain unchanged.
 
 ⚪ Not Started · 🔵 In Progress · 🟠 In Review · 🔴 Blocked · 🟢 Done
 
