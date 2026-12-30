@@ -15,7 +15,7 @@ Effort is in person-days. From and To indicate planned work dates. Due is the de
 | No. | Task | PIC | Effort | From | To | Due | Status | Notes |
 |---|---|---|---:|---|---|---|---|---|
 | 1 | Finalize and submit plan | PM | 0.5 | Dec 29 | Dec 29 | Before 08:00 Dec 30 | 🟢 Done |  |
-| 2 | Review [M01–M15](../02-requirements/feature-list.md) with the PO | BA | 1 | Dec 29 | Dec 30 | Jan 6 | 🟠 In Review |  |
+| 2 | Review the [15 mockup items (M01–M15)](../02-requirements/feature-list.md) with the PO | BA | 1 | Dec 29 | Dec 30 | Jan 6 | 🟠 In Review |  |
 | 3 | Verify public APIs and data coverage | SE | 1 | Dec 29 | Dec 30 | Jan 6 | 🔵 In Progress |  |
 | 4 | Select stack with SE | Developer | 0.5 | Dec 30 | Dec 30 | Jan 6 | ⚪ Not Started |  |
 | 5 | Sketch dashboard (optional) | Designer | 1 | Dec 30 | Dec 31 | Jan 6 | ⚪ Not Started |  |
@@ -57,7 +57,7 @@ Effort is in person-days. From and To indicate planned work dates. Due is the de
 
 ## Expected Deliverables
 
-- [ ] [Feature list](../02-requirements/feature-list.md) reviewed with PO
+- [ ] [Mockup feature list (M01–M15)](../02-requirements/feature-list.md) reviewed with PO · [Retained and deferred work](../02-requirements/backlog.md)
 - [ ] UI/UX Mock-up (Optional)
 - [ ] Tech Stack Selection
 - [ ] Public API & Data Source List
