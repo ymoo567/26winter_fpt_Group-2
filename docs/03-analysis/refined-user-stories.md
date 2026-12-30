@@ -2,60 +2,62 @@
 
 [Stories](user-stories.md) · [Matrix](traceability-matrix.md) · [Design](../04-design/architecture.md)
 
-Use labeled fixtures. Each numbered case is a proposed acceptance check, not a test result.
+Use [F01–F12](../02-requirements/feature-list.md) as the reference for the checks below. These checks are proposed. Record actual results in the [test plan](../07-verification/test-plan.md).
 
 ## US-001
 
-**AC-M01 · Language selection** — Select each of VI, EN, KO and ZH, then switch from the overview. Keep the area and risk unchanged. For an unsupported locale show the picker. Confirm translations with speakers.
+**AC-F01 · Language Picker · Must Have** — Switch among VI, EN, KO and ZH. Try an unsupported device language. Offer the picker and preserve the area, map, date and values. Use readable labels in each language.
 
 ## US-002
 
-**AC-M02 · Choose a home area** — Select manually, then try the simulated location option and deny access. Manual selection remains available. Label simulated locations. Verify returning-user behavior only when preferences are actually stored.
+**AC-F02 · Location Selection · Must Have** — Skip setup, select manually, simulate a failed lookup and try an area spanning multiple cells. Show a labelled default, retain manual selection and let the user choose the cell. No device permission is required.
 
-**AC-M03 · Skip setup** — Skip without granting access, then open the area list. Label any default as a demo area. Do not request coordinates or imply it is home.
-
-**AC-M07 · Area map and list** — Select two areas quickly, including Tam Ky, then deliver the older response last. Retain the last selection. Update the heading, map and panels together. Mark missing risk with a question mark and text.
+**AC-F03 · Interactive Flood Map · Must Have** — Pan and zoom, use the keyboard list, select a shared boundary and switch cells quickly. Return the first response last. Use one 9 km cell ID, a labelled legend and the latest selection. Distinguish outside coverage from a missing estimate.
 
 ## US-003
 
-M04, M06, M07 · Use separate providers and request IDs. Reject old responses and preserve valid independent series when one source times out. Verify city-level labels and local timestamps.
+F03–F07 · Track providers and request IDs independently. Reject old responses and preserve valid independent series when one source times out. Verify city-level labels and local timestamps.
 
 ## US-004
 
-**AC-M04 · Current risk** — Exercise Low, Medium, High and missing risk in the same area. Use text and distinct symbols, show source time and mark estimates unofficial. Missing data gives Unknown, never Low.
+**AC-F04 · Current Flood Risk · Must Have** — Compare two points in one cell at one issue time. Try Low, Medium, High, missing and expired inputs. Match the level within a cell. Explain the basis, source, time and limits. Use text and symbols. Missing or stale inputs give Unknown.
 
-**AC-M05 · Three-day risk outlook** — Load three local dates spanning a month boundary, with one missing level. Show today and the next two days. Mark only the missing date Unknown. Label the horizon as illustrative.
+**AC-F05 · Three-Day Risk Outlook · Must Have** — Open three local dates across a month boundary. Omit one day and switch cells. Show issue time and validity, label illustrative values and flag unknown uncertainty. Only the missing day is Unknown. Ignore stale responses.
 
 ## US-005
 
-**AC-M06 · Seven-day rainfall chart** — Load seven local dates including zero and one missing rainfall value. Display mm bars with matching accessible values. Preserve zero, label gaps and keep rain independent of risk.
+**AC-F06 · Seven-Day Rainfall Forecast · Must Have** — Verify a real rainfall value against its source by area, date and units. Compare seven forecast dates including zero and a gap. Table and chart agree in mm. Distinguish zero from missing, observations from forecasts and provider coverage from the risk grid.
 
 ## US-006
 
-**AC-M08 · Warning header** — Change Low to Medium with an unavailable official feed. Show the yellow Get ready header with text. Identify the estimate separately and mark official status unavailable.
+**AC-F07 · Flood Alerts and Warnings · Must Have** — Cross four risk levels with Active, None and Unavailable. Check partial coverage, an expired notice and a failed fetch. Keep the priority banner and official status independent. Show issuer, time, coverage and source. Only a fresh successful check can establish None.
 
-**AC-M09 · One priority action** — Enter Medium, then remove the approved message. Show one labeled sample action during the demo. With no approved content, show availability information and no invented instruction.
+**AC-F08 · Safety Guidelines · Plus** — Open the flooded-street topic, reset a sample checklist and remove the approved content. Show the publisher and review date. When guidance is unavailable, show its status without inventing instructions.
 
 ## US-007
 
-Deferred · [Hazard layers](../02-requirements/backlog.md). Sample route shading is not a verified overlay.
+Deferred · [Hazard layers](../02-requirements/backlog.md). Keep a verified hazard footprint separate from the F03 risk grid.
 
 ## US-008
 
-**AC-M10 · Route preview and offline access** — Open Medium preview and simulate disconnection without a valid cache. Label the sample. Do not claim a saved route without verified storage and freshness. Provide a way back.
-
-**AC-M11 · Automatic switch to the route** — Choose the High demo scenario and separately simulate tapping a notification. Both fixture paths open the sample view with a return control. A real estimate cannot launch navigation or push an alert.
-
-**AC-M13 · Flood-aware walking directions** — Inspect hatching, dashed line and X, then start and stop the simulated steps. Show sample turn, street and distance only in simulation. Stop clears the cue. No live directions or safety claim.
-
-**AC-M14 · One nearby shelter** — Inspect the sample distance and time, then remove the shelter record. Identify the sample explicitly. No verified record means no recommendation. The call control must not dial.
-
-**AC-M15 · “It’s flooded outside” mode** — Choose the flooded-outside branch while directions are active and return to preview. Stop the cue, display only a clearly marked example checklist and disable dialing. Returning must not resume guidance automatically.
+**AC-F09 · Nearby Shelters · Plus** — Compare the map and list and test missing coordinates and an expired operating status. Show verified positions, reference distance and status. Stale status is unconfirmed. Do not dial during the demo.
 
 ## US-009
 
-**AC-M12 · Estimated flooding time** — Load a sample onset time, then remove the timing evidence. Mark example time as simulated. Hide unsupported times and never derive an evacuation deadline.
+The former onset-time scenario is outside the current feature list. F05 covers daily outlooks only.
 
 ## US-010
 
-M01–M15 · Test on a narrow phone and desktop, including keyboard selection and VI/EN labels. Repeat with disconnected feeds, retaining unavailable states and simulated labels. Record defects and review decisions.
+F01–F07 · Test on a narrow phone and desktop, including keyboard selection and VI/EN labels. Repeat with disconnected feeds, retaining unavailable states and simulated labels. Record defects and review decisions.
+
+## US-011
+
+**AC-F10 · Historical Flood Photos · Plus** — Filter by area, date and cell. Try overlapping reports, an image with restricted reuse and an empty result. Group duplicates, credit permitted photos, link to originals and distinguish approximate reports from confirmed points. An empty result means no matching records.
+
+## US-012
+
+**AC-F11 · Local Flood News Summaries · Plus** — Load duplicate and conflicting articles, then simulate a failed refresh. Keep dates and links, separate conflicting accounts and report retrieval failure. News cannot change official status.
+
+## US-013
+
+**AC-F12 · Community Flood Reports · Plus** — Preview a sample report with a photo. Test redaction, consent, edits, withdrawal, flags and expiry. Limit public location to the cell. Protect personal details, distinguish community reports from warnings and disable real submission in the demo.
