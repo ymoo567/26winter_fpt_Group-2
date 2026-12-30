@@ -27,6 +27,7 @@ Effort is in person-days. From and To are planned work dates. Due is the deadlin
 | 13 | Test MVP and report defects | Tester | 1 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started | Mobile and data checks |
 | 14 | Deploy MVP on free hosting | SE | 0.5 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started | Rehearse Jan 5 |
 | 15 | Lead final review and demo | PM | 0.5 | Jan 6 | Jan 6 | Jan 6 | ⚪ Not Started | Record PO feedback |
+| 16 | Build a trial model on partial data | TBD | TBD | Dec 30 | TBD | TBD | 🔵 In Progress | Exploratory only |
 
 ## Delivery details
 
@@ -75,7 +76,7 @@ For each analysis, state the question, method and reason, assumptions, result an
 
 Before updating this table, compare the latest [BRD](../02-requirements/BRD.md), [feature list](../02-requirements/feature-list.md), [story and design mapping](../03-analysis/traceability-matrix.md), [development plan](dev_plan.md), [task files](../dev_tasks/) and [test plan](../07-verification/test-plan.md). Reconcile changes to scope, owners and dates. Flag conflicts in Notes. A proposal alone does not establish progress.
 
-Update Status and Notes with evidence links, gaps and next steps. Append new work only when needed for these outputs. Design and testing are part of the tasks above. Model training starts in Week 2.
+Update Status and Notes with evidence links, gaps and next steps. Append new work only when needed for these outputs. Design and testing are part of the tasks above. Task 16 uses the first available data to try out the modeling workflow. Dec 30 is the first reported activity date. Confirm the owner and timing with the team. The Jan 4–5 target review and formal Week 2 baseline remain unchanged.
 
 ⚪ Not Started · 🔵 In Progress · 🟠 In Review · 🔴 Blocked · 🟢 Done
 
