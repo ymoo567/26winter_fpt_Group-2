@@ -6,27 +6,43 @@
 
 > Educational prototype only. This app does not issue official flood warnings.
 
-## Shared task list
+## Tasks
 
-Each row has a lead for coordination and teammates who share the work. Proposed roles and dates are open to team confirmation. **To** is the planned handoff. **Due** is the task deadline. Effort is in person-days. TBD estimates need team confirmation. SE = Software Engineer.
+Effort is in person-days. From and To are planned work dates. Due is the deadline (Da Nang time). SE = Software Engineer.
 
-| No. | Task | Lead | Contributors | Effort | From | To | Due | Status | Notes |
-|---|---|---|---|---:|---|---|---|---|---|
-| 1 | Finalize and submit the plan | PM | All roles | 0.5 | Dec 29 | Dec 29 | Before 08:00 Dec 30 | 🟢 Done | Initial submission complete. The PM continues daily plan reporting as described below. |
-| 2 | Share the team’s current [feature list (F01–F12)](../02-requirements/feature-list.md) with the PO | BA | All roles | 1 | Dec 29 | Dec 31 | Before 08:00 ICT on Dec 31 | 🟠 In Review | Team discussion complete. Post the current list once in the PO group chat. Some features may change after the team reviews the full dataset. |
-| 3 | Verify public APIs and collect Da Nang rainfall | SE | Developer, BA | TBD | Dec 29 | Jan 4 | Jan 6 | 🔵 In Progress | Share a real sample early. Record source, area, dates, units, time zone and gaps. |
-| 4 | Build the flood-event list | BA | PM, Tester | TBD | Dec 30 | Jan 4 | Jan 6 | ⚪ Not Started | Record date, area and source link for every event. Merge duplicates and flag uncertainty. |
-| 5 | Draft and refine [user stories](../03-analysis/user-stories.md) | BA | Designer, Tester | TBD | Dec 30 | Dec 30 | Dec 30 | 🟠 In Review | After design review, check [acceptance criteria](../03-analysis/refined-user-stories.md) against the screens. |
-| 6 | Review the dashboard mock-up and [UML diagrams](../04-design/architecture.md) | Designer | SE, BA | TBD | Dec 30 | Dec 30 | Dec 30 | 🟠 In Review | Designer checks language selection and missing data. SE checks architecture and flow. Sketch only if needed. |
-| 7 | Prepare the [development plan](dev_plan.md) and [task files](../dev_tasks/) | PM | Developer, SE | TBD | Dec 30 | Dec 30 | Dec 30 | 🟠 In Review | Link tasks to refined stories and identify dependencies. |
-| 8 | Review development tasks before implementation | PM | All roles | TBD | Dec 30 | Dec 30 | Dec 30 | ⚪ Not Started | Resolve feedback and confirm owners, effort and handoffs. |
-| 9 | Select the stack and set up the environment | Developer | SE | 1 | Dec 30 | Dec 31 | Jan 6 | ⚪ Not Started | Agree on the stack Dec 30 and run the app locally Dec 31. |
-| 10 | Clean rainfall and match events | SE | Tester, Developer | TBD | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | Start with the sample. Check duplicates, units and local dates. Separate zero from missing rain. Match by date and area. |
-| 11 | Explore rainfall and build the summary page | BA | Designer, SE | TBD | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | Prepare charts on the sample and rerun the statistics below on cleaned data. |
-| 12 | Integrate rainfall and build the MVP | Developer | SE, Designer | 4 | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started | SE connects the API or real export by Jan 4. Show area map, rainfall bars, date, mm, source and gaps. Label any simulated risk header clearly. |
-| 13 | Check flood coverage and choose the prediction target | PM | BA, SE, Tester | TBD | Jan 4 | Jan 5 | Jan 6 | ⚪ Not Started | Record the evidence and PO decision below. |
-| 14 | Prepare scenarios, review UI and report defects | Tester | Designer, Developer | 2.5 | Dec 31 | Jan 6 | Jan 6 | ⚪ Not Started | Draft [tests](../07-verification/test-plan.md) Dec 31. On Jan 5–6 verify values and charts against cleaned rows, review risk labels and retest fixes. |
-| 15 | Deploy and demonstrate all three outputs | PM | SE, All roles | 1 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started | SE deploys on free hosting. PM leads the Jan 6 review using the checklist below. |
+| No. | Task | PIC | Effort | From | To | Due | Status |
+|---|---|---|---:|---|---|---|---|
+| 1 | Finalize and submit plan | PM | 0.5 | Dec 29 | Dec 29 | Before 08:00 Dec 30 | 🟢 Done |
+| 2 | Share [F01–F12](../02-requirements/feature-list.md) with PO | BA | 1 | Dec 29 | Dec 31 | Before 08:00 ICT on Dec 31 | 🟠 In Review |
+| 3 | Verify APIs and collect rainfall | SE | TBD | Dec 29 | Jan 4 | Jan 6 | 🔵 In Progress |
+| 4 | Select stack with SE | Developer | 0.5 | Dec 30 | Dec 30 | Jan 6 | ⚪ Not Started |
+| 5 | Review dashboard mock-up | Designer | TBD | Dec 30 | Dec 30 | Dec 30 | 🟠 In Review |
+| 6 | Set up development environment | Developer | 0.5 | Dec 31 | Dec 31 | Jan 6 | ⚪ Not Started |
+| 7 | Integrate public APIs | SE | 2 | Dec 31 | Jan 4 | Jan 6 | ⚪ Not Started |
+| 8 | Build map, rainfall table and alert UI | Developer | 2 | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started |
+| 9 | Prepare test scenarios | Tester | 1 | Dec 31 | Dec 31 | Jan 6 | ⚪ Not Started |
+| 10 | List flood events with sources | BA | TBD | Dec 30 | Jan 4 | Jan 6 | ⚪ Not Started |
+| 11 | Clean rainfall and match events | SE | TBD | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started |
+| 12 | Analyze rainfall and build summary | BA | TBD | Dec 31 | Jan 5 | Jan 6 | ⚪ Not Started |
+| 13 | Test MVP and report defects | Tester | 1 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started |
+| 14 | Deploy MVP on free hosting | SE | 0.5 | Jan 5 | Jan 6 | Jan 6 | ⚪ Not Started |
+| 15 | Lead final review and demo | PM | 0.5 | Jan 6 | Jan 6 | Jan 6 | ⚪ Not Started |
+
+## Notes
+
+- **2** — Team discussion is complete. BA posts the current proposal once in the PO group chat on Dec 31 before 08:00. The seven core features (F01–F07) and five additions (F08–F12) cover the month and may change after data review.
+- **3, 7–8** — Share a real rainfall sample early. Label simulated warnings clearly.
+- **5, 13** — Designer checks the map legend and warnings on Jan 5. Tester verifies displayed values against the cleaned data.
+- **10–12** — Record each event’s date, area and source. Remove duplicates, align local dates and units, and distinguish missing values from zero. BA and SE review the prediction target together.
+
+<details>
+<summary>Dec 30 design and development reviews</summary>
+
+- 🟠 In Review — BA checks [stories](../03-analysis/user-stories.md) and [acceptance criteria](../03-analysis/refined-user-stories.md). SE checks [UML diagrams](../04-design/architecture.md) against the mock-up.
+- 🟠 In Review — Developer coordinates the [development plan](dev_plan.md) and [task breakdown](../dev_tasks/).
+- ⚪ Not Started — Developer leads the team review before implementation.
+
+</details>
 
 ## Jan 4–5 · Choose the prediction target
 
@@ -41,7 +57,7 @@ Record the evidence before selecting the Week 2 model. A large download alone do
 | Too few flood records | Predict whether the next 24-hour rainfall total exceeds the 95th percentile of comparable training-period totals. Check rainfall so far, humidity and soil moisture available at prediction time. Label results as heavy-rain probability. |
 | Missing inputs or uncertain coverage | Document the gap and confirm a reduced scope with the PO. Keep the real-rainfall demo. |
 
-**Decision log** — Matched events by year: TBD · Coverage gaps: TBD · Selected target and rationale: TBD · PM to record on Jan 5.
+**Decision log** — Matched events by year: TBD · Coverage gaps: TBD · Selected target and rationale: TBD · BA to record on Jan 5.
 
 ## Jan 6 · Acceptance checklist
 
